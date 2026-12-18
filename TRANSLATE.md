@@ -92,7 +92,13 @@ Verify that the header contains the requested version and correct date and that 
 php Tools/prepare_upload.php X.Y.Z
 ```
 
-The ignored Markdown helper contains a clickable, properly encoded survey URL prefilled with the version, shared metadata from [LANGUAGE_LIBRARY.md](LANGUAGE_LIBRARY.md), and local email/site values from the ignored `UPLOAD.local.ini`. Human maintainer only: On first use, copy `UPLOAD.local.ini.example` to `UPLOAD.local.ini` and fill in both values. Complete the CAPTCHA, upload `German_X.Y.Z.zip`, review the values, and submit the survey manually.
+The tool generates `UPLOAD.local.md` containing a prefilled Consortium Language Library submission link and manual submission instructions. It uses shared metadata from [LANGUAGE_LIBRARY.md](LANGUAGE_LIBRARY.md) and local configuration from `UPLOAD.local.ini`.
+
+Both local files are ignored by Git. Keep them out of commits and do not disclose the prefilled URL or personal configuration values.
+
+If the local configuration is missing or invalid, report the issue and refer to [Tools/README.md](Tools/README.md) for setup instructions. Continue with the remaining translation workflow.
+
+Submission, including CAPTCHA completion, uploading the release archive and reviewing the submitted information, is performed manually by the maintainer.
 
 ## 7. Review, stage and publish the translation
 
