@@ -1,6 +1,6 @@
 # Instructions
 
-For any translation task from English to German, consult the rules as described in [Rules/German.md](Rules/German.md).
+When translating, reviewing, or revising German REDCap language strings, follow [Rules/German.md](Rules/German.md).
 
 For a versioned translation request, follow [TRANSLATE.md](TRANSLATE.md) to fetch the source strings first.
 Strings to be translated are in [English_NEW.ini](Todo/English_NEW.ini).
