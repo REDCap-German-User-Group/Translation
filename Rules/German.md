@@ -40,12 +40,16 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tatsächlich verwendete deutsche Beschriftung übernehmen.
 
+Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs auf ein bestimmtes Projekt und der Sperrung eines Benutzerkontos. Verwende „Benutzerablauf“ und vergleichbare missverständliche Verkürzungen nicht.
+
 | Englisch | Deutsch | Hinweise |
 |---|---|---|
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
+| Account Expiration | Kontoablauf | Vom Ablauf des Projektzugriffs unterscheiden. |
 | Action Tag | Action Tag | Plural: Action Tags. |
 | Advanced Logic | Erweiterte Logik | |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
+| Analysis/Cleanup | Analyse/Bereinigung | |
 | Arm | Arm | Plural: Arme. Technische Bezeichner und API-Parameter unverändert lassen. |
 | Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
 | Branching Logic | Verzweigungslogik | Auch in Zusammensetzungen verwenden, z. B. „Verzweigungslogik-Editor“. |
@@ -60,25 +64,32 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Conditional Logic | Bedingte Logik | |
 | Control Center | Control Center | |
 | Custom Rule | Benutzerdefinierte Regel | |
+| DAG Switcher | DAG Switcher | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
 | Data Collection | Datenerhebung | |
 | Data Dictionary | Data Dictionary | REDCap-spezifischen Begriff unverändert beibehalten. In Zusammensetzungen Bindestriche verwenden, z. B. Data-Dictionary-Import. |
 | Data Entry | Dateneingabe | |
 | Data Entry Form | Eingabeformular | |
+| Data Export Rights | Datenexportrechte | |
 | Data Quality | Datenqualität | |
 | Data Quality Rule | Datenqualitätsregel | |
 | Data Query | Datenrückfrage / Datenabfrage | „Datenrückfrage“ im Data Resolution Workflow (DRW). „Datenabfrage“ bei Datenbankabfragen oder beim Abrufen von Daten. |
 | Data Resolution Workflow | Data Resolution Workflow | Abkürzung DRW beibehalten. |
 | Data Validation | Datenvalidierung | |
+| Data Viewing Rights | Datenanzeigerechte | |
 | Define My Events | Events definieren | |
 | De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
 | Designate Instruments for My Events | Instrumente den Events zuweisen | |
+| Development | Entwicklung | Als Projektstatus. |
 | Discrepancy | Diskrepanz | |
 | Double Data Entry | Doppelerfassung | |
+| Draft Mode | Entwurfsmodus | |
 | EHR | EHR | Abkürzung beibehalten, z. B. EHR-Zugriff. |
+| Enter Draft Mode | Entwurfsmodus starten | |
 | E-signature | E-Signatur | Plural: E-Signaturen. |
 | Event | Event | Plural: Events. Im Kontext der longitudinalen Projektstruktur immer „Event“ verwenden. Bei allgemeinen Ereignissen kontextabhängig übersetzen. |
 | Event Name | Eventname | |
+| Expiration Date | Ablaufdatum | |
 | External Module | External Module | Plural: External Modules. |
 | Field | Feld | |
 | Field Annotation | Feldannotation | Von „Field Note“ (Feldnotiz) unterscheiden. |
@@ -105,6 +116,7 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Missing Data Code | Missing Data Code | Plural: Missing Data Codes (MDCs). |
 | Missing Value | Fehlender Wert | |
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
+| Move to Production | In Produktion verschieben | |
 | My Projects | Meine Projekte | |
 | No Access | Kein Zugriff | |
 | Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
@@ -116,11 +128,21 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Piping | Piping | Nicht übersetzen. |
 | Playground | Playground | Insbesondere „API Playground“ unverändert beibehalten. |
 | Pre-defined Rule | Vordefinierte Regel | |
+| Production | Produktion | Als Projektstatus. |
 | Project | Projekt | |
+| Project Administrator Group | Projektadministratorgruppe | Abkürzungen PAG und PAGs beibehalten. |
 | Project Dashboard | Projekt-Dashboard | |
+| Project Design and Setup | Projektdesign und -einrichtung | Bezeichnung des Benutzerrechts. |
 | Project Home | Projektstart | |
 | Project Home and Design | Projektverwaltung | |
+| Project ID | Projekt-ID | |
+| Project Owner | Projektverantwortlicher | Im Sinne von REDCap ein Benutzer mit Rechten für das Projektdesign oder die Verwaltung der Benutzerrechte. |
+| Project Purpose | Projektzweck | |
+| Project Revision History | Projektänderungsverlauf | |
+| Project Settings | Projekteinstellungen | |
 | Project Setup | Projekt-Setup | |
+| Project Status | Projektstatus | |
+| Project Title | Projekttitel | |
 | Public Survey Link | Öffentlicher Fragebogenlink | |
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
@@ -137,12 +159,14 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Repeating Instruments and Events | Wiederholbare Instrumente und Events | |
 | Report | Report | Plural: Reports. Bei REDCap-Reports „Bericht“ vermeiden. |
 | Required Field | Pflichtfeld | |
+| Role | Rolle | |
 | Section Header | Abschnittsüberschrift | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
 | Special Function | Spezialfunktion | |
 | Stop Action | Stop Action | Plural: Stop Actions. „Stop-Aktion“ vermeiden. |
+| Submit Changes for Review | Änderungen zur Prüfung einreichen | |
 | Survey | Fragebogen / Umfrage | Verwende „Fragebogen“, wenn das konkrete, als Survey bereitgestellte Instrument gemeint ist. Verwende „Umfrage“, wenn die Durchführung, Organisation, Teilnahme oder der allgemeine Vorgang einer Befragung im Vordergrund steht. Berücksichtige bei zusammengesetzten Begriffen die etablierte REDCap-Terminologie. |
 | Survey Access Code | Fragebogen-Zugangscode | |
 | Survey Completion | Fragebogenabschluss | |
@@ -160,9 +184,17 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Text Validation | Textvalidierung | |
 | Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
 | Tutorials | Tutorials | Singular: Tutorial. |
+| Two-Factor Authentication | Zwei-Faktor-Authentifizierung | Abkürzung 2FA beibehalten. |
 | Unique Event Name | Eindeutiger Eventname | |
 | User | Benutzer | |
+| User Access | Benutzerzugriff | |
+| User Access Dashboard | User Access Dashboard | Etablierte Funktionsbezeichnung beibehalten. |
+| User Account | Benutzerkonto | |
+| User Expiration | Ablauf des Benutzerzugriffs | Bei projektbezogenem Zugriff „Ablauf des Projektzugriffs“. Je nach Kontext auch „Zugriff läuft ab am“ oder „Ablaufdatum“, sofern der Bezug eindeutig ist. |
+| User Privileges | Benutzerrechte | Wie „User Rights“. |
 | User Rights | Benutzerrechte | |
+| User Role | Benutzerrolle | |
+| Username | Benutzername | |
 | Validation | Validierung | |
 | Validation Error | Validierungsfehler | |
 | Validation Type | Validierungstyp | |
