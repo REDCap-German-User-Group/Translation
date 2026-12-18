@@ -45,34 +45,53 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
 | Action Tag | Action Tag | Plural: Action Tags. |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
+| Arm | Arm | Plural: Arme. Technische Bezeichner und API-Parameter unverändert lassen. |
 | Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
 | Button | Button | „Schaltfläche“ vermeiden. |
+| Classic Project | Klassisches Projekt | |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
 | Codebook | Codebook | |
 | Completed | Abgeschlossen | Als Projektstatus großschreiben. |
 | Control Center | Control Center | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
+| Data Collection | Datenerhebung | |
+| Data Dictionary | Data Dictionary | REDCap-spezifischen Begriff unverändert beibehalten. In Zusammensetzungen Bindestriche verwenden, z. B. Data-Dictionary-Import. |
+| Data Entry | Dateneingabe | |
 | Data Entry Form | Eingabeformular | |
 | Data Quality | Datenqualität | |
+| Define My Events | Events definieren | |
 | De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
+| Designate Instruments for My Events | Instrumente den Events zuweisen | |
 | Double Data Entry | Doppelerfassung | |
 | EHR | EHR | Abkürzung beibehalten, z. B. EHR-Zugriff. |
 | E-signature | E-Signatur | Plural: E-Signaturen. |
 | Event | Event | Plural: Events. Im Kontext der longitudinalen Projektstruktur immer „Event“ verwenden. Bei allgemeinen Ereignissen kontextabhängig übersetzen. |
+| Event Name | Eventname | |
 | External Module | External Module | Plural: External Modules. |
+| Field | Feld | |
+| Field Annotation | Feldannotation | Von „Field Note“ (Feldnotiz) unterscheiden. |
 | Field Embedding | Feldeinbettung | |
+| Field Label | Feldlabel | |
+| Field Name | Feldname | Die Unterscheidung zwischen „Field Name“ und „Variable Name“ im englischen Original beibehalten. |
+| Field Note | Feldnotiz | Von „Field Annotation“ (Feldannotation) unterscheiden. |
+| Field Type | Feldtyp | |
 | File Repository | Datei-Repository | |
 | Form | Formular | Die im englischen Original verwendete Unterscheidung zwischen „Form“ und „Instrument“ beibehalten. Die Begriffe nicht eigenmächtig vereinheitlichen. |
 | Full Access | Vollzugriff | |
 | Full Data Set | Vollständiger Datenbestand | |
 | Home | Start | Im Menü „Projektverwaltung“. |
+| Instance | Instanz | |
 | Instrument | Instrument | Siehe auch „Form“. |
+| Instrument Name | Instrumentname | |
 | Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
 | Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
+| Longitudinal Project | Longitudinales Projekt | |
+| Matrix of Fields | Feldmatrix | |
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
 | My Projects | Meine Projekte | |
 | No Access | Kein Zugriff | |
 | Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
+| Online Designer | Online Designer | |
 | P.I. | P.I. | Abkürzung beibehalten. |
 | Participant | Teilnehmer | |
 | Participant List | Teilnehmerliste | |
@@ -87,9 +106,17 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
 | Record | Datensatz | Plural: Datensätze. |
+| Record ID | Datensatz-ID | Die Unterscheidung zwischen „Record ID“, „Record Name“ und „Record Label“ im englischen Original beibehalten, auch wenn sich die Begriffe im jeweiligen Kontext auf denselben Datensatz beziehen. |
+| Record Label | Datensatzlabel | Siehe auch „Record ID“. |
 | Record List Cache | Datensatzlisten-Cache | |
+| Record Name | Datensatzname | Siehe auch „Record ID“. |
+| Record Status Dashboard | Datensatzstatus-Dashboard | |
+| Repeat Instance | Wiederholungsinstanz | Unterscheide zwischen der Wiederholbarkeit eines Instruments oder Events und einer konkreten Wiederholungsinstanz. Verwende „wiederholbar“ für die konfigurierte Eigenschaft und „Wiederholungsinstanz“ für eine konkrete Instanz. |
+| Repeating Event | Wiederholbares Event | Siehe auch „Repeat Instance“. |
+| Repeating Instrument | Wiederholbares Instrument | Siehe auch „Repeat Instance“. |
 | Repeating Instruments and Events | Wiederholbare Instrumente und Events | |
 | Report | Report | Plural: Reports. Bei REDCap-Reports „Bericht“ vermeiden. |
+| Section Header | Abschnittsüberschrift | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
@@ -108,8 +135,10 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Survey Status | Fragebogenstatus | Aktiv- oder Offline-Status des Fragebogens. Vom Bearbeitungsstatus einer einzelnen Antwort unterscheiden. |
 | Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
 | Tutorials | Tutorials | Singular: Tutorial. |
+| Unique Event Name | Eindeutiger Eventname | |
 | User | Benutzer | |
 | User Rights | Benutzerrechte | |
+| Variable Name | Variablenname | Siehe auch „Field Name“. |
 | View & Edit | Anzeigen & Bearbeiten | Bei Zugriffsrechten und Berechtigungen. |
 
 ## Häufige REDCap-Begriffe / Stil

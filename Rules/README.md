@@ -34,3 +34,9 @@ Am 4. Oktober 2022 wurde in Commit `db46936` angeregt, die Terminologie mit ande
     - [ ] „Fragebogen-Zugangscode“ (`survey_628`), „Fragebogen-Login“ (`survey_573`) und „Umfrage-Verteilungstools“ (`app_24`) samt Verweisen vereinheitlichen.
     - [ ] „Fragebogenstatus“ für den Aktiv- oder Offline-Status verwenden (`survey_374`). „Umfrageeinstellungen“ beibehalten (`survey_314`, `multilang_63`).
     - [ ] „Fragebogenteilnehmer“ bei `dashboard_73` durch „Umfrageteilnehmer“ ersetzen. „Fragebogenantwort“ und „Fragebogenabschluss“ auch in Zusammensetzungen prüfen (`survey_1497`, `survey_747`).
+  - [ ] Bei `api_97` die Gruppenbeschriftung „Arms“ im API Playground auf „Arme“ umstellen. Technische Bezeichner und API-Parameter unverändert lassen.
+  - [ ] Die zehn Fundstellen von „Datenwörterbuch“ im CDIS-Projekt-Setup prüfen und „Data Dictionary“ verwenden, auch in Zusammensetzungen wie „Data-Dictionary-Import“.
+  - [ ] „Feldanmerkung“ und „Feldanmerkungen“ bei `syntax_editor_100`, `syntax_editor_101` und `syntax_editor_115` durch die passenden Formen von „Feldannotation“ ersetzen. „Feldnotiz“ weiterhin für „Field Note“ verwenden.
+  - [ ] „Feldbeschriftung“ bei `report_builder_30`, `report_builder_206`, `report_builder_208`, `identifier_check_06` und `multilang_unique_data_entry_field_conflict_prompt` im Kontext auf „Feldlabel“ umstellen. Platzhalter unverändert lassen.
+  - [ ] Bei Feld- und Variablennamen sowie Datensatz-ID, Datensatzname und Datensatzlabel die begriffliche Zuordnung mit dem englischen Original abgleichen.
+  - [ ] Auch außerhalb der Funktionsbezeichnung zwischen wiederholbaren Instrumenten oder Events und konkreten Wiederholungsinstanzen unterscheiden. Insbesondere `global_138`, `design_1105` und `design_1106` prüfen.
