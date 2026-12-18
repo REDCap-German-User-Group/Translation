@@ -46,23 +46,27 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 | Button | Button | „Schaltfläche“ vermeiden. |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
 | Codebook | Codebook | |
+| Completed | Abgeschlossen | Als Projektstatus großschreiben. |
 | Control Center | Control Center | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
 | Data Entry Form | Eingabeformular | |
 | Data Quality | Datenqualität | |
 | De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
-| Double Data Entry | doppelte Dateneingabe | |
+| Double Data Entry | Doppelerfassung | |
+| EHR | EHR | Abkürzung beibehalten, z. B. EHR-Zugriff. |
+| E-signature | E-Signatur | Plural: E-Signaturen. |
+| Event | Event | Plural: Events. Im Kontext der longitudinalen Projektstruktur immer „Event“ verwenden. Bei allgemeinen Ereignissen kontextabhängig übersetzen. |
+| External Module | External Module | Plural: External Modules. |
+| Field Embedding | Feldeinbettung | |
+| File Repository | Datei-Repository | |
+| Form | Formular | Die im englischen Original verwendete Unterscheidung zwischen „Form“ und „Instrument“ beibehalten. Die Begriffe nicht eigenmächtig vereinheitlichen. |
+| Full Access | Vollzugriff | |
+| Full Data Set | Vollständiger Datenbestand | |
+| Home | Start | Im Menü „Projektverwaltung“. |
+| Instrument | Instrument | Siehe auch „Form“. |
+| Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
+| Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
 
-- EHR = EHR
-- E-signature = E-Signatur
-- Event = Event
-- External Modules = External Modules
-- Field Embedding = Feldeinbettung
-- File Repository = Datei-Repository
-- Form = Formular
-- Instrument = Instrument
-- Lock(ing) = Sperre(n)
-- Logging = Logging (und Zusammensetzugen als "...log", z.B. E-Mail-Log)
 - Notification = Benachrichtigung
 - P.I. = P.I.
 - Piping = Piping
@@ -70,7 +74,6 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 - Project = Projekt
 - Project Dashboard = Projekt-Dashboard
 - Project Home and Design = Projektverwaltung
-- Home = Start (Menü Projektverwaltung)
 - Setup = Setup (Menü Projektverwaltung)
 - Record = Datensatz
 - Report = Report (bisher: Berichte)
@@ -84,9 +87,7 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Häufige REDCap-Begriffe / Stil
 
-- Completed (Projektstatus): "Abgeschlossen" großschreiben, wenn es als Statuswert gemeint ist.
-- Full Data Set: "Vollständiger Datensatz".
-- No Access: "Kein Zugriff"; Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten"; Full Access: "Vollzugriff".
+- No Access: "Kein Zugriff"; Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten".
 - Mobile App bleibt meist "Mobile App"; in Zusammensetzungen auch "Mobile-App-...".
 - Record List Cache = Datensatzlisten-Cache; Rapid Retrieval bleibt "Rapid Retrieval".
 - Repeating Instruments and Events = "wiederholte Instrumente und Events".
