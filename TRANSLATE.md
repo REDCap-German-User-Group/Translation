@@ -100,6 +100,48 @@ If the local configuration is missing or invalid, report the issue and refer to 
 
 Submission, including CAPTCHA completion, uploading the release archive and reviewing the submitted information, is performed manually by the maintainer.
 
-## 7. Review, stage and publish the translation
+## 7. Review and stage the translation
 
-Review `git diff -- Translation/German.ini Todo/English_NEW.ini Todo/German_NEW.ini`. Stage only `Translation/German.ini` with `git add Translation/German.ini`, then review `git diff --cached -- Translation/German.ini` and the unstaged batch files. Stop with the translation staged but uncommitted so the result can be reviewed. Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated and unstaged. After review, commit the finished translation. When it is ready to publish, create and push a tag such as `vX.Y.Z` on that commit. A [GitHub Actions workflow](.github/workflows/release.yml) checks the header version and creates the GitHub release with one uploaded asset, `German_X.Y.Z.zip`, containing `Translation/README.md` as `README.md` and `Translation/German.ini` as `German.ini`. GitHub additionally displays its automatically generated source archives; `.gitattributes` excludes all repository files from them, so the versioned release asset is the intended download. Existing bare version tags are historical and need no changes.
+Review the complete translation diff, including the batch files:
+
+```bash
+git diff -- Translation/German.ini Todo/English_NEW.ini Todo/German_NEW.ini
+```
+
+Verify that the changes are limited to the intended translations and header updates. Investigate unexpected modifications, deletions or formatting changes.
+
+Preserve unrelated staged and unstaged changes. If `Translation/German.ini` contains unrelated modifications, stage only the intended changes. If they cannot be reliably separated, leave the file unstaged and report the issue.
+
+When all changes in `Translation/German.ini` belong to this translation, stage the file:
+
+```bash
+git add -- Translation/German.ini
+```
+
+Review the staged translation and repository status:
+
+```bash
+git diff --cached -- Translation/German.ini
+git status --short
+```
+
+Keep both batch files populated and unstaged as review aids.
+
+Stop with the translation staged but uncommitted. Report:
+
+- REDCap version and number of newly translated keys.
+- Number of unused keys retained and any missing translations.
+- Validation results and outstanding issues.
+- Whether the local submission helper was generated successfully.
+- A suggested commit message.
+
+Use the following commit message convention:
+
+- `Add German translations for REDCap X.Y.Z` when new translations were added.
+- `Update German translation metadata for REDCap X.Y.Z` when only the header changed.
+
+## 8. Commit, tag and publish the release
+
+This step is outside the default workflow. Perform only the actions explicitly requested by the maintainer.
+
+After review, commit the finished translation. When it is ready to publish, create and push a tag such as `vX.Y.Z` on that commit. A [GitHub Actions workflow](.github/workflows/release.yml) checks the header version and creates the GitHub release with one uploaded asset, `German_X.Y.Z.zip`, containing `Translation/README.md` as `README.md` and `Translation/German.ini` as `German.ini`. GitHub additionally displays its automatically generated source archives; `.gitattributes` excludes all repository files from them, so the versioned release asset is the intended download. Existing bare version tags are historical and need no changes.
