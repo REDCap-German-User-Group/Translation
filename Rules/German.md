@@ -10,7 +10,8 @@ Bevorzuge bei mehreren gleichwertigen Übersetzungsmöglichkeiten eine Formulier
 
 Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige dabei die festgelegte Terminologie und den bestehenden deutschen Sprachbestand. Übernimm offensichtlich fehlerhafte oder unpassende frühere Übersetzungen nicht ungeprüft.
 
-- Auf Imperative (in Menüpunkten, auf Buttons) verzichten (z.B. nicht "Verwalte Sperrung" sondern "Sperren verwalten").
+- Verwende für handlungsbezogene Beschriftungen von Buttons, Menüpunkten, Links und vergleichbaren Bedienelementen den Infinitiv. Vermeide imperative Formulierungen und direkte Anreden.
+- In Anleitungen, Hilfetexten und Meldungen sind höfliche Aufforderungen in der Sie-Form zulässig und häufig sinnvoll, z. B. „Wählen Sie ein Projekt aus.“
 - Da das REDCap UI an vielen Stellen sehr längensensitiv ist, sollten insbesondere für Strings mit einzelne Worte oder sehr kurzen Sequenzen möglichst gleich lange (oder kürzere) Übersetzungen gefunden werden, um einen Overflow oder ungünstige Umbrüche über die Grenzen eines UI-Widgets zu vermeiden. 
 - Deutsche Umlaute und ß immer direkt verwenden, also ä/ö/ü/Ä/Ö/Ü/ß statt ae/oe/ue/Ae/Oe/Ue/ss. In vollständig großgeschriebenen Wörtern Umlaute ebenfalls verwenden (Ä/Ö/Ü), aber ß als SS schreiben.
 - Strings nutzen Platzhalter: {0}, {1:With Context Indicator}, {2}  
