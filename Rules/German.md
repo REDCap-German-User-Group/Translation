@@ -44,24 +44,36 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 |---|---|---|
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
 | Action Tag | Action Tag | Plural: Action Tags. |
+| Advanced Logic | Erweiterte Logik | |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
 | Arm | Arm | Plural: Arme. Technische Bezeichner und API-Parameter unverändert lassen. |
 | Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
+| Branching Logic | Verzweigungslogik | Auch in Zusammensetzungen verwenden, z. B. „Verzweigungslogik-Editor“. |
 | Button | Button | „Schaltfläche“ vermeiden. |
+| Calculated Field | Berechnetes Feld | |
+| Calculation | Berechnung | |
+| Calculation Equation | Berechnungsformel | |
 | Classic Project | Klassisches Projekt | |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
 | Codebook | Codebook | |
 | Completed | Abgeschlossen | Als Projektstatus großschreiben. |
+| Conditional Logic | Bedingte Logik | |
 | Control Center | Control Center | |
+| Custom Rule | Benutzerdefinierte Regel | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
 | Data Collection | Datenerhebung | |
 | Data Dictionary | Data Dictionary | REDCap-spezifischen Begriff unverändert beibehalten. In Zusammensetzungen Bindestriche verwenden, z. B. Data-Dictionary-Import. |
 | Data Entry | Dateneingabe | |
 | Data Entry Form | Eingabeformular | |
 | Data Quality | Datenqualität | |
+| Data Quality Rule | Datenqualitätsregel | |
+| Data Query | Datenrückfrage / Datenabfrage | „Datenrückfrage“ im Data Resolution Workflow (DRW). „Datenabfrage“ bei Datenbankabfragen oder beim Abrufen von Daten. |
+| Data Resolution Workflow | Data Resolution Workflow | Abkürzung DRW beibehalten. |
+| Data Validation | Datenvalidierung | |
 | Define My Events | Events definieren | |
 | De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
 | Designate Instruments for My Events | Instrumente den Events zuweisen | |
+| Discrepancy | Diskrepanz | |
 | Double Data Entry | Doppelerfassung | |
 | EHR | EHR | Abkürzung beibehalten, z. B. EHR-Zugriff. |
 | E-signature | E-Signatur | Plural: E-Signaturen. |
@@ -75,8 +87,10 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Field Name | Feldname | Die Unterscheidung zwischen „Field Name“ und „Variable Name“ im englischen Original beibehalten. |
 | Field Note | Feldnotiz | Von „Field Annotation“ (Feldannotation) unterscheiden. |
 | Field Type | Feldtyp | |
+| Field Validation | Feldvalidierung | |
 | File Repository | Datei-Repository | |
 | Form | Formular | Die im englischen Original verwendete Unterscheidung zwischen „Form“ und „Instrument“ beibehalten. Die Begriffe nicht eigenmächtig vereinheitlichen. |
+| Form Display Logic | Form Display Logic | Abkürzung FDL beibehalten. |
 | Full Access | Vollzugriff | |
 | Full Data Set | Vollständiger Datenbestand | |
 | Home | Start | Im Menü „Projektverwaltung“. |
@@ -85,18 +99,23 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Instrument Name | Instrumentname | |
 | Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
 | Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
+| Logic Editor | Logik-Editor | |
 | Longitudinal Project | Longitudinales Projekt | |
 | Matrix of Fields | Feldmatrix | |
+| Missing Data Code | Missing Data Code | Plural: Missing Data Codes (MDCs). |
+| Missing Value | Fehlender Wert | |
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
 | My Projects | Meine Projekte | |
 | No Access | Kein Zugriff | |
 | Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
 | Online Designer | Online Designer | |
+| Outlier | Ausreißer | |
 | P.I. | P.I. | Abkürzung beibehalten. |
 | Participant | Teilnehmer | |
 | Participant List | Teilnehmerliste | |
 | Piping | Piping | Nicht übersetzen. |
 | Playground | Playground | Insbesondere „API Playground“ unverändert beibehalten. |
+| Pre-defined Rule | Vordefinierte Regel | |
 | Project | Projekt | |
 | Project Dashboard | Projekt-Dashboard | |
 | Project Home | Projektstart | |
@@ -105,6 +124,7 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Public Survey Link | Öffentlicher Fragebogenlink | |
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
+| Real-time Execution | Echtzeit-Ausführung | |
 | Record | Datensatz | Plural: Datensätze. |
 | Record ID | Datensatz-ID | Die Unterscheidung zwischen „Record ID“, „Record Name“ und „Record Label“ im englischen Original beibehalten, auch wenn sich die Begriffe im jeweiligen Kontext auf denselben Datensatz beziehen. |
 | Record Label | Datensatzlabel | Siehe auch „Record ID“. |
@@ -116,10 +136,13 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Repeating Instrument | Wiederholbares Instrument | Siehe auch „Repeat Instance“. |
 | Repeating Instruments and Events | Wiederholbare Instrumente und Events | |
 | Report | Report | Plural: Reports. Bei REDCap-Reports „Bericht“ vermeiden. |
+| Required Field | Pflichtfeld | |
 | Section Header | Abschnittsüberschrift | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
+| Special Function | Spezialfunktion | |
+| Stop Action | Stop Action | Plural: Stop Actions. „Stop-Aktion“ vermeiden. |
 | Survey | Fragebogen / Umfrage | Verwende „Fragebogen“, wenn das konkrete, als Survey bereitgestellte Instrument gemeint ist. Verwende „Umfrage“, wenn die Durchführung, Organisation, Teilnahme oder der allgemeine Vorgang einer Befragung im Vordergrund steht. Berücksichtige bei zusammengesetzten Begriffen die etablierte REDCap-Terminologie. |
 | Survey Access Code | Fragebogen-Zugangscode | |
 | Survey Completion | Fragebogenabschluss | |
@@ -133,11 +156,16 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Survey Response | Fragebogenantwort | |
 | Survey Settings | Umfrageeinstellungen | |
 | Survey Status | Fragebogenstatus | Aktiv- oder Offline-Status des Fragebogens. Vom Bearbeitungsstatus einer einzelnen Antwort unterscheiden. |
+| Syntax Error | Syntaxfehler | |
+| Text Validation | Textvalidierung | |
 | Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
 | Tutorials | Tutorials | Singular: Tutorial. |
 | Unique Event Name | Eindeutiger Eventname | |
 | User | Benutzer | |
 | User Rights | Benutzerrechte | |
+| Validation | Validierung | |
+| Validation Error | Validierungsfehler | |
+| Validation Type | Validierungstyp | |
 | Variable Name | Variablenname | Siehe auch „Field Name“. |
 | View & Edit | Anzeigen & Bearbeiten | Bei Zugriffsrechten und Berechtigungen. |
 
