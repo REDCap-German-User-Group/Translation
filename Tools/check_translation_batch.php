@@ -19,7 +19,8 @@ foreach ($english as $key => $source) {
 	}
 	foreach (array(
 		'placeholder' => '/\{[0-9]+(?::[^{}]*)?\}/u',
-		'action tag' => '/@[A-Z][A-Z0-9_]*/',
+		// Match hyphenated tags such as @LANGUAGE-FORCE without including German suffixes like -Tag in @NOW-Tag.
+		'action tag' => '/@[A-Z][A-Z0-9_]*(?:-[A-Z0-9_]+)*\b/u',
 	) as $kind => $pattern) {
 		preg_match_all($pattern, $source, $sourceMatches);
 		preg_match_all($pattern, $german[$key], $targetMatches);
