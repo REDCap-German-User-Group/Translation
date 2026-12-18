@@ -38,15 +38,21 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Fixe Begriffe
 
-- Action Tags = Action Tags
-- Alert = Alarm
-- Button = Button
-- Codebook = Codebook
-- Control Center = Control Center
-- Clinical Data Mart = Clinical Data Mart
-- Data Access Group = Zugriffsgruppe
-- Data Entry Form = Eingabeformular
-- Double Data Entry = doppelte Dateneingabe
+| Englisch | Deutsch | Hinweise |
+|---|---|---|
+| Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
+| Action Tag | Action Tag | Plural: Action Tags. |
+| Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
+| Button | Button | „Schaltfläche“ vermeiden. |
+| Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
+| Codebook | Codebook | |
+| Control Center | Control Center | |
+| Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
+| Data Entry Form | Eingabeformular | |
+| Data Quality | Datenqualität | |
+| De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
+| Double Data Entry | doppelte Dateneingabe | |
+
 - EHR = EHR
 - E-signature = E-Signatur
 - Event = Event
@@ -78,11 +84,7 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Häufige REDCap-Begriffe / Stil
 
-- Access Control Group / ACG: als "Access Control Group" bzw. "ACG" stehen lassen. Bei Zusammensetzungen sind deutsche Formen wie "ACG-Zuweisung", "ACG-Konformität", "ACG-Name" sinnvoll und kurz.
-- Alert: "Alarm"; "alert logs" entsprechend "Alarm-Logs".
 - Completed (Projektstatus): "Abgeschlossen" großschreiben, wenn es als Statuswert gemeint ist.
-- Data Quality: "Datenqualität".
-- De-Identified: "De-identifiziert".
 - Full Data Set: "Vollständiger Datensatz".
 - No Access: "Kein Zugriff"; Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten"; Full Access: "Vollzugriff".
 - Mobile App bleibt meist "Mobile App"; in Zusammensetzungen auch "Mobile-App-...".
