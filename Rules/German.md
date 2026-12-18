@@ -12,7 +12,9 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 - Verwende für handlungsbezogene Beschriftungen von Buttons, Menüpunkten, Links und vergleichbaren Bedienelementen den Infinitiv. Vermeide imperative Formulierungen und direkte Anreden.
 - In Anleitungen, Hilfetexten und Meldungen sind höfliche Aufforderungen in der Sie-Form zulässig und häufig sinnvoll, z. B. „Wählen Sie ein Projekt aus.“
-- Da das REDCap UI an vielen Stellen sehr längensensitiv ist, sollten insbesondere für Strings mit einzelne Worte oder sehr kurzen Sequenzen möglichst gleich lange (oder kürzere) Übersetzungen gefunden werden, um einen Overflow oder ungünstige Umbrüche über die Grenzen eines UI-Widgets zu vermeiden. 
+- Berücksichtige den verfügbaren Platz in der REDCap-Benutzeroberfläche. Halte insbesondere Beschriftungen von Buttons, Menüpunkten, Tabs, Spaltenüberschriften und anderen kompakten Bedienelementen möglichst kurz. Strebe eine dem englischen Original vergleichbare oder geringere Länge an, sofern Bedeutung und Verständlichkeit erhalten bleiben.
+- Verwende gebräuchliche und eindeutig verständliche Abkürzungen, wenn der verfügbare Platz dies erfordert. Vermeide ungewöhnliche oder eigens konstruierte Abkürzungen.
+- Prüfe bei Zweifeln den tatsächlichen Verwendungskontext im REDCap-Quellcode. Bei Fließtexten, Hilfetexten und längeren Meldungen haben Verständlichkeit und sprachliche Natürlichkeit Vorrang vor der Zeichenanzahl.
 - Deutsche Umlaute und ß immer direkt verwenden, also ä/ö/ü/Ä/Ö/Ü/ß statt ae/oe/ue/Ae/Oe/Ue/ss. In vollständig großgeschriebenen Wörtern Umlaute ebenfalls verwenden (Ä/Ö/Ü), aber ß als SS schreiben.
 - Strings nutzen Platzhalter: {0}, {1:With Context Indicator}, {2}  
   Diese müssen erhalten bleiben, können aber an die richtige Stelle gesetzt werden (und dann kann es sein, dass duch Wortumstellung die Reihenfolge der Platzhalter z.B. "{1} .. {0} ... {2}" ist).
