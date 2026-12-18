@@ -299,10 +299,12 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Variable Name | Variablenname | Siehe auch „Field Name“. |
 | View & Edit | Anzeigen & Bearbeiten | Bei Zugriffsrechten und Berechtigungen. |
 
-## Häufige REDCap-Begriffe / Stil
+## Technische Begriffe und Fehlermeldungen
 
-- Bei API-, Datenbank-, PHP-, MySQL-/MariaDB- und ähnlichen technischen Fehlermeldungen Fachbegriffe, Dateinamen, SQL-Optionen und Konfigurationswerte unverändert lassen.
-
+- Übersetze technische Erläuterungen, Hinweise und Fehlermeldungen, die für Benutzer oder Administratoren bestimmt sind, in verständliches Deutsch. Verwende dabei die etablierte Fachterminologie.
+- Behalte technische Bezeichner wie Dateinamen, Pfade, Funktionsnamen, API-Parameter, SQL-Anweisungen, Konfigurationsoptionen, Konfigurationswerte und Fehlercodes unverändert bei.
+- Behalte wörtlich wiedergegebene Fehlermeldungen externer Systeme, Bibliotheken und Laufzeitumgebungen unverändert bei. Übersetze den erläuternden Begleittext.
+- Lasse ausschließlich für Entwickler oder die technische Fehlerdiagnose bestimmte Meldungen, insbesondere API-Fehlermeldungen, im englischen Original. Dies erleichtert die internationale Kommunikation, die Fehlersuche und die Erstellung von Bug Reports.
 
 ## Anrede
 
@@ -311,8 +313,3 @@ _"Here, you can ..."_ soll immer förmlich ("Sie") übersetzt werden. Gegebenenf
 ## Gendern
 
 Vermeiden. Generisches Maskulin. Kürzer und einfacher zu lesen/verstehen.
-
-## Dinge, die NICHT übersetzt werden sollten
-
-- REDCap-spezifische Fachbegriffe (wie z.B. Action Tags, Smart Variables, Piping)
-- (Technische) Fehlermeldungen, insbesondere API, die nicht für Endbenutzer intendiert sind. Beibehaltung des Englischen erleichtert die internationale Kommunikation (Hilfestellung auf der Community Site; Bug Reports).
