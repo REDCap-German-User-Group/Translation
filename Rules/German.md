@@ -11,7 +11,9 @@ Bevorzuge bei mehreren gleichwertigen Übersetzungsmöglichkeiten eine Formulier
 Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige dabei die festgelegte Terminologie und den bestehenden deutschen Sprachbestand. Übernimm offensichtlich fehlerhafte oder unpassende frühere Übersetzungen nicht ungeprüft.
 
 - Verwende für handlungsbezogene Beschriftungen von Buttons, Menüpunkten, Links und vergleichbaren Bedienelementen den Infinitiv. Vermeide imperative Formulierungen und direkte Anreden.
-- In Anleitungen, Hilfetexten und Meldungen sind höfliche Aufforderungen in der Sie-Form zulässig und häufig sinnvoll, z. B. „Wählen Sie ein Projekt aus.“
+- Verwende bei direkter Anrede durchgehend die höfliche Sie-Form („Sie“, „Ihnen“, „Ihr“). Verwende keine Du-Form.
+- Bevorzuge natürliche und verständliche Formulierungen. Übersetze englische Konstruktionen mit „you“ nicht zwangsläufig durch direkte Anrede. Unpersönliche Formulierungen sind zulässig, wenn sie im Deutschen natürlicher wirken. In Anleitungen, Hilfetexten und Meldungen sind höfliche Aufforderungen in der Sie-Form häufig sinnvoll, z. B. „Wählen Sie ein Projekt aus.“
+- Bewahre bei Aussagen aus der Perspektive des Benutzers die Ich-Form, z. B. „Ich stimme zu“.
 - Berücksichtige den verfügbaren Platz in der REDCap-Benutzeroberfläche. Halte insbesondere Beschriftungen von Buttons, Menüpunkten, Tabs, Spaltenüberschriften und anderen kompakten Bedienelementen möglichst kurz. Strebe eine dem englischen Original vergleichbare oder geringere Länge an, sofern Bedeutung und Verständlichkeit erhalten bleiben.
 - Verwende gebräuchliche und eindeutig verständliche Abkürzungen, wenn der verfügbare Platz dies erfordert. Vermeide ungewöhnliche oder eigens konstruierte Abkürzungen.
 - Prüfe bei Zweifeln den tatsächlichen Verwendungskontext im REDCap-Quellcode. Bei Fließtexten, Hilfetexten und längeren Meldungen haben Verständlichkeit und sprachliche Natürlichkeit Vorrang vor der Zeichenanzahl.
@@ -305,10 +307,6 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 - Behalte technische Bezeichner wie Dateinamen, Pfade, Funktionsnamen, API-Parameter, SQL-Anweisungen, Konfigurationsoptionen, Konfigurationswerte und Fehlercodes unverändert bei.
 - Behalte wörtlich wiedergegebene Fehlermeldungen externer Systeme, Bibliotheken und Laufzeitumgebungen unverändert bei. Übersetze den erläuternden Begleittext.
 - Lasse ausschließlich für Entwickler oder die technische Fehlerdiagnose bestimmte Meldungen, insbesondere API-Fehlermeldungen, im englischen Original. Dies erleichtert die internationale Kommunikation, die Fehlersuche und die Erstellung von Bug Reports.
-
-## Anrede
-
-_"Here, you can ..."_ soll immer förmlich ("Sie") übersetzt werden. Gegebenenfalls passiv formuliert ("man").
 
 ## Gendern
 
