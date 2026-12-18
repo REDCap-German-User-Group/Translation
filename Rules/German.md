@@ -38,6 +38,8 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Fixe Begriffe
 
+Die Glossareinträge legen die bevorzugte Terminologie für die jeweiligen REDCap-Konzepte fest. Passe Groß- und Kleinschreibung, Flexion, Numerus und Satzbau an den jeweiligen Kontext an. Verwende bei zusammengesetzten Begriffen die festgelegte Terminologie sinngemäß. Übersetze nicht mechanisch anhand einzelner Wortbestandteile. Bei abweichender fachlicher Bedeutung hat der tatsächliche Verwendungskontext Vorrang.
+
 Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tatsächlich verwendete deutsche Beschriftung übernehmen.
 
 Behalte die Eigennamen von Produkten, Diensten, Organisationen und Integrationen einschließlich ihrer offiziellen Schreibweise bei, sofern das Glossar keine abweichende Übersetzung vorgibt. Dies gilt beispielsweise für Twilio, Mosio, SendGrid, DocuSign und Google reCAPTCHA. Übersetze beschreibende Bestandteile außerhalb des Eigennamens und beachte bei deutschen Zusammensetzungen die Bindestrichregeln.
@@ -65,11 +67,16 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Calculated Field | Berechnetes Feld | |
 | Calculation | Berechnung | |
 | Calculation Equation | Berechnungsformel | |
+| Checkbox | Checkbox | Plural: Checkboxen. Feldtyp: „Mehrfachauswahl – Checkboxen“. |
+| Choice | Option | Bei Bedarf auch „Auswahloption“. |
+| Choice Code | Optionscode | |
+| Choice Label | Optionslabel | |
 | Classic Project | Klassisches Projekt | |
 | Clinical Data Interoperability Services | Clinical Data Interoperability Services | Abkürzung CDIS beibehalten. |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
 | Clinical Data Pull | Clinical Data Pull | Abkürzung CDP beibehalten. |
 | Codebook | Codebook | |
+| Complete | Vollständig | Als Formularstatus. Vom Projektstatus „Completed“ (Abgeschlossen) unterscheiden. |
 | Completed | Abgeschlossen | Als Projektstatus großschreiben. |
 | Conditional Logic | Bedingte Logik | |
 | Consent Form | Einwilligungsformular | |
@@ -79,6 +86,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | DAG Switcher | DAG Switcher | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
 | Data Collection | Datenerhebung | |
+| Data Collection Instrument | Datenerhebungsinstrument | Unterscheide zwischen „Datenerhebung“ (Data Collection) und „Dateneingabe“ (Data Entry). Verwende „Datenerfassung“ nicht als beliebig austauschbares Synonym. |
 | Data Comparison Tool | Datenvergleich | |
 | Data Dictionary | Data Dictionary | REDCap-spezifischen Begriff unverändert beibehalten. In Zusammensetzungen Bindestriche verwenden, z. B. Data-Dictionary-Import. |
 | Data Entry | Dateneingabe | |
@@ -100,12 +108,15 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Data Viewing Rights | Datenanzeigerechte | |
 | Define My Events | Events definieren | |
 | De-Identified | De-identifiziert | Substantiv: De-Identifizierung. Nicht durch „anonymisiert“ oder „pseudonymisiert“ ersetzen. |
+| Descriptive Field | Beschreibendes Feld | |
 | Designate Instruments for My Events | Instrumente den Events zuweisen | |
 | Development | Entwicklung | Als Projektstatus. |
 | Discrepancy | Diskrepanz | |
 | Display Language | Anzeigesprache | |
 | Double Data Entry | Doppelerfassung | |
 | Draft Mode | Entwurfsmodus | |
+| Draft Preview Mode | Entwurfsvorschau-Modus | Von „Draft Mode“ (Entwurfsmodus) unterscheiden. |
+| Drop-down List | Dropdown-Liste | Feldtyp: „Einzelauswahl – Dropdown-Liste“. |
 | Dynamic Data Pull | Dynamic Data Pull | Abkürzung DDP beibehalten. |
 | e-Consent | e-Consent | Schreibweise einschließlich Groß- und Kleinschreibung beibehalten. |
 | e-Consent Form | e-Consent-Formular | |
@@ -122,6 +133,8 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | FHIR Resource | FHIR-Ressource | |
 | Field | Feld | |
 | Field Annotation | Feldannotation | Von „Field Note“ (Feldnotiz) unterscheiden. |
+| Field Comment | Feldkommentar | Von „Field Note“ (Feldnotiz) und „Field Annotation“ (Feldannotation) unterscheiden. |
+| Field Comment Log | Feldkommentar-Log | |
 | Field Embedding | Feldeinbettung | |
 | Field Label | Feldlabel | |
 | Field Mapping | Feldzuordnung | „Map a field“ mit „Ein Feld zuordnen“ übersetzen, „Mapped fields“ mit „Zugeordnete Felder“. „Mapping“ in etablierten Funktionsnamen wie „EHR-Mapping-Hilfe“ beibehalten. |
@@ -136,11 +149,14 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Filter Logic | Filterlogik | |
 | Form | Formular | Die im englischen Original verwendete Unterscheidung zwischen „Form“ und „Instrument“ beibehalten. Die Begriffe nicht eigenmächtig vereinheitlichen. |
 | Form Display Logic | Form Display Logic | Abkürzung FDL beibehalten. |
+| Form Name | Formularname | Von „Instrument Name“ (Instrumentname) unterscheiden. |
+| Form Status | Formularstatus | |
 | Full Access | Vollzugriff | |
 | Full Data Set | Vollständiger Datenbestand | |
 | Home | Start | Im Menü „Projektverwaltung“. |
 | Identifier | Identifikator | Verwende „Identifikator“ im Kontext identifizierender Informationen und der De-Identifizierung. Bei technischen Kennzeichnungen je nach Kontext „Kennung“, „ID“ oder den etablierten Fachbegriff verwenden. |
 | Identifier Field | Identifikatorfeld | |
+| Incomplete | Unvollständig | Als Formularstatus. |
 | Instance | Instanz | |
 | Instant Adjudication | Sofort-Adjudizierung | |
 | Instrument | Instrument | Siehe auch „Form“. |
@@ -156,6 +172,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Logic Editor | Logik-Editor | |
 | Longitudinal Project | Longitudinales Projekt | |
 | Mapping Helper | Mapping-Hilfe | „EHR Mapping Helper“ als „EHR-Mapping-Hilfe“ übersetzen. |
+| Matrix Group | Matrixgruppe | „Matrix Group Name“ als „Matrixgruppenname“ übersetzen. |
 | Matrix of Fields | Feldmatrix | |
 | Metadata | Metadaten | |
 | Missing Data Code | Missing Data Code | Plural: Missing Data Codes (MDCs). |
@@ -163,6 +180,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
 | Move to Production | In Produktion verschieben | |
 | Multi-Language Management | Multi-Language Management | Abkürzung MLM beibehalten. |
+| Multiple Choice Field | Multiple-Choice-Feld | Verwende „Multiple-Choice-Feld“ als Oberbegriff für Felder mit vorgegebenen Auswahloptionen. Unterscheide zwischen „Einzelauswahl“ (Single Answer) und „Mehrfachauswahl“ (Multiple Answers). Übersetze „Multiple Choice“ nicht pauschal mit „Mehrfachauswahl“. |
 | My Projects | Meine Projekte | |
 | MyCap | MyCap | |
 | MyCap Mobile App | MyCap Mobile App | |
@@ -196,6 +214,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Project XML File | Projekt-XML-Datei | |
 | Public Report | Öffentlicher Report | |
 | Public Survey Link | Öffentlicher Fragebogenlink | |
+| Radio Button | Radio-Button | Plural: Radio-Buttons. Feldtyp: „Einzelauswahl – Radio-Buttons“. |
 | Randomization | Randomisierung | |
 | Randomization Model | Randomisierungsmodell | |
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
@@ -205,6 +224,8 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
 | Real-time Execution | Echtzeit-Ausführung | |
 | Record | Datensatz | Plural: Datensätze. |
+| Record Auto-Numbering | Automatische Datensatznummerierung | |
+| Record Home Page | Datensatz-Übersicht | Übersicht über einen einzelnen Datensatz. Vom Datensatzstatus-Dashboard unterscheiden. |
 | Record ID | Datensatz-ID | Die Unterscheidung zwischen „Record ID“, „Record Name“ und „Record Label“ im englischen Original beibehalten, auch wenn sich die Begriffe im jeweiligen Kontext auf denselben Datensatz beziehen. |
 | Record Label | Datensatzlabel | Siehe auch „Record ID“. |
 | Record List Cache | Datensatzlisten-Cache | |
@@ -214,6 +235,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | REDCap Consortium | REDCap-Konsortium | |
 | REDCap Messenger | REDCap Messenger | |
 | REDCap Mobile App | REDCap Mobile App | |
+| REDCap SHARE | REDCap SHARE | Groß- und Kleinschreibung beibehalten. |
 | REDCap Shared Library | REDCap Shared Library | |
 | Remove All Identifier Fields | Alle Identifikatorfelder entfernen | Bezeichnung des Exportrechts. |
 | Repeat Instance | Wiederholungsinstanz | Unterscheide zwischen der Wiederholbarkeit eines Instruments oder Events und einer konkreten Wiederholungsinstanz. Verwende „wiederholbar“ für die konfigurierte Eigenschaft und „Wiederholungsinstanz“ für eine konkrete Instanz. |
@@ -227,6 +249,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Rich Text Editor | Rich-Text-Editor | |
 | Role | Rolle | |
 | Scheduling Module | Planungsmodul | |
+| Secondary Unique Field | Sekundäres eindeutiges Feld | |
 | Section Header | Abschnittsüberschrift | |
 | Send-It | Send-It | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
@@ -236,6 +259,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Special Function | Spezialfunktion | |
 | Stop Action | Stop Action | Plural: Stop Actions. „Stop-Aktion“ vermeiden. |
 | Submit Changes for Review | Änderungen zur Prüfung einreichen | |
+| Super API Token | Super-API-Token | Plural: Super-API-Tokens. |
 | Survey | Fragebogen / Umfrage | Verwende „Fragebogen“, wenn das konkrete, als Survey bereitgestellte Instrument gemeint ist. Verwende „Umfrage“, wenn die Durchführung, Organisation, Teilnahme oder der allgemeine Vorgang einer Befragung im Vordergrund steht. Berücksichtige bei zusammengesetzten Begriffen die etablierte REDCap-Terminologie. |
 | Survey Access Code | Fragebogen-Zugangscode | |
 | Survey Completion | Fragebogenabschluss | |
@@ -246,15 +270,20 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Survey Page | Fragebogenseite | |
 | Survey Participant | Umfrageteilnehmer | |
 | Survey Queue | Fragebogenliste | |
+| Survey Queue Link | Link zur Fragebogenliste | |
 | Survey Response | Fragebogenantwort | |
+| Survey Response Status | Status der Fragebogenantwort | Von „Survey Status“ (Fragebogenstatus) unterscheiden. |
+| Survey Return Code | Fragebogen-Rückkehrcode | Bei eindeutigem Bezug genügt „Rückkehrcode“. |
 | Survey Settings | Umfrageeinstellungen | |
 | Survey Status | Fragebogenstatus | Aktiv- oder Offline-Status des Fragebogens. Vom Bearbeitungsstatus einer einzelnen Antwort unterscheiden. |
+| Survey Title | Fragebogentitel | |
 | Syntax Error | Syntaxfehler | |
 | Text Validation | Textvalidierung | |
 | Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
 | Tutorials | Tutorials | Singular: Tutorial. |
 | Two-Factor Authentication | Zwei-Faktor-Authentifizierung | Abkürzung 2FA beibehalten. |
 | Unique Event Name | Eindeutiger Eventname | |
+| Unverified | Ungeprüft | Als Formularstatus. |
 | User | Benutzer | |
 | User Access | Benutzerzugriff | |
 | User Access Dashboard | User Access Dashboard | Etablierte Funktionsbezeichnung beibehalten. |
