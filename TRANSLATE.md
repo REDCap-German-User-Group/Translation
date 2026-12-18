@@ -23,7 +23,7 @@ Use the generated batch as the basis for translation. The untranslated and unuse
 
 If the fetch fails, investigate and resolve the cause where possible. Do not proceed with stale files, substitute another REDCap version, or bypass the tool's validation.
 
-If no English keys are missing, skip translation and merging. Continue with the translation header update and subsequent workflow steps.
+If no English keys are missing, skip steps 2–4 and continue with the translation header update in step 5.
 
 ## 2. Translate the batch
 
@@ -36,18 +36,34 @@ Translate every entry in `Todo/English_NEW.ini` into `Todo/German_NEW.ini`. Cons
 
 If `Todo/German_NEW.ini` contains entries outside the current English batch, preserve any uncommitted translation work before regenerating the batch. Do not silently discard unrelated translations.
 
-## 3. Validate and merge the translations
-
-Check that every key in the fetched English file has a German entry with the same placeholders and action tags. Review quoting, markup, and the translation diff. Then merge the translations:
+## 3. Validate the translation batch
 
 ```bash
-php Tools/check_translation_batch.php Todo/English_NEW.ini Todo/German_NEW.ini
+php Tools/check_translation_batch.php Todo/English_NEW.ini Todo/German_NEW.ini --strict
+```
+
+The validator checks that both files are parseable by PHP, contain identical key sets, and have matching placeholders and Action Tags for each entry.
+
+Review every translation in the current batch against its English source, including entries reused from previous work. Do not rely solely on the Git diff or automated validation.
+
+Review the completed translation batch for:
+
+- Accuracy, completeness, terminology and consistency with the translation rules.
+- Correct quoting and escaping.
+- Preserved HTML structure, technical attributes and other functional markup.
+- Appropriate translations of user-facing text within HTML attributes.
+
+Resolve all validation errors and review findings before merging. Repeat validation after corrections.
+
+## 4. Merge the translations
+
+```bash
 php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini
 ```
 
 Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated after the merge. They are review aids and should remain unstaged.
 
-## 4. Update and validate the translation header
+## 5. Update and validate the translation header
 
 Set the version, local date, and unused-key comment in the full German file. The tool computes unused keys from the endpoint's English key set and the **local** German file. It retains all unused translations for older REDCap branches:
 
@@ -56,7 +72,7 @@ php Tools/update_language_header.php X.Y.Z
 php Tools/check_language_file.php Translation/German.ini
 ```
 
-## 5. Prepare the local submission helper
+## 6. Prepare the local submission helper
 
 ```bash
 php Tools/prepare_upload.php X.Y.Z
@@ -64,6 +80,6 @@ php Tools/prepare_upload.php X.Y.Z
 
 The ignored Markdown helper contains a clickable, properly encoded survey URL prefilled with the version, shared metadata from [LANGUAGE_LIBRARY.md](LANGUAGE_LIBRARY.md), and local email/site values from the ignored `UPLOAD.local.ini`. Human maintainer only: On first use, copy `UPLOAD.local.ini.example` to `UPLOAD.local.ini` and fill in both values. Complete the CAPTCHA, upload `German_X.Y.Z.zip`, review the values, and submit the survey manually.
 
-## 6. Review, stage and publish the translation
+## 7. Review, stage and publish the translation
 
 Review `git diff -- Translation/German.ini Todo/English_NEW.ini Todo/German_NEW.ini`. Stage only `Translation/German.ini` with `git add Translation/German.ini`, then review `git diff --cached -- Translation/German.ini` and the unstaged batch files. Stop with the translation staged but uncommitted so the result can be reviewed. Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated and unstaged. After review, commit the finished translation. When it is ready to publish, create and push a tag such as `vX.Y.Z` on that commit. A [GitHub Actions workflow](.github/workflows/release.yml) checks the header version and creates the GitHub release with one uploaded asset, `German_X.Y.Z.zip`, containing `Translation/README.md` as `README.md` and `Translation/German.ini` as `German.ini`. GitHub additionally displays its automatically generated source archives; `.gitattributes` excludes all repository files from them, so the versioned release asset is the intended download. Existing bare version tags are historical and need no changes.

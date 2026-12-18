@@ -15,7 +15,17 @@ php Tools/update_language_header.php 17.5.0
 
 Für einen anderen Host kann beim Abruf `--endpoint URL` verwendet werden. Das vollständige Verfahren steht in [TRANSLATE.md](../TRANSLATE.md).
 
-`check_translation_batch.php` prüft vor dem Merge, ob alle abgerufenen englischen Schlüssel in `German_NEW.ini` vorhanden sind und Platzhalter sowie Action Tags erhalten blieben.
+## check_translation_batch.php
+
+`check_translation_batch.php` prüft, ob PHP beide Dateien einlesen kann, alle englischen Schlüssel in der deutschen Datei vorhanden sind und die Platzhalter und Action Tags pro Schlüssel übereinstimmen.
+
+Für eine bestimmte REDCap-Version zusätzlich `--strict` verwenden. Damit meldet das Skript auch deutsche Schlüssel, die in der aktuellen englischen Datei fehlen. Die Reihenfolge der Schlüssel spielt keine Rolle.
+
+```bash
+php Tools/check_translation_batch.php Todo/English_NEW.ini Todo/German_NEW.ini --strict
+```
+
+Bei eigenständigen Übersetzungsaufträgen ohne `--strict` bleiben zusätzliche deutsche Schlüssel zulässig.
 
 ## prepare_upload.php
 

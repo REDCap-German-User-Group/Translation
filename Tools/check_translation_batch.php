@@ -1,8 +1,9 @@
 <?php
 
 if (PHP_SAPI !== 'cli') exit("CLI only.\n");
-if ($argc !== 3) {
-	fwrite(STDERR, "Usage: php Tools/check_translation_batch.php <English_NEW.ini> <German_NEW.ini>\n");
+$strict = $argc === 4 && $argv[3] === '--strict';
+if ($argc !== 3 && !$strict) {
+	fwrite(STDERR, "Usage: php Tools/check_translation_batch.php <English_NEW.ini> <German_NEW.ini> [--strict]\n");
 	exit(1);
 }
 $english = @parse_ini_file($argv[1]);
@@ -29,6 +30,11 @@ foreach ($english as $key => $source) {
 		sort($expected);
 		sort($actual);
 		if ($expected !== $actual) $errors[] = "$key: $kind mismatch";
+	}
+}
+if ($strict) {
+	foreach (array_diff_key($german, $english) as $key => $_) {
+		$errors[] = "$key: unexpected German key";
 	}
 }
 if ($errors) {
