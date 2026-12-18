@@ -57,3 +57,10 @@ Am 4. Oktober 2022 wurde in Commit `db46936` angeregt, die Terminologie mit ande
   - [ ] „Datei-Upload“ und „Datei-Download“ einheitlich schreiben (vgl. `info_29` und `sendit_41`). Auch Feldtypen und Zusammensetzungen prüfen, z. B. „File-Upload-Felder“ bei `alerts_166` in „Datei-Upload-Felder“ ändern.
   - [ ] „Rich Text Editor“ bei `design_783` und weiteren Vorkommen an „Rich-Text-Editor“ bei `multilang_90` angleichen.
   - [ ] „Identifier“ im Kontext prüfen. Zwischen „Identifikator“ bei identifizierenden Informationen (z. B. `data_export_tool_92`) und technischen Bezeichnungen wie „Kennung“ (z. B. `cdis_pm_ehr_manager_review_field_identifier`) unterscheiden.
+  - [ ] „Mehrsprachenverwaltung“ durch „Multi-Language Management“ ersetzen, wenn die REDCap-Funktion gemeint ist (z. B. `syntax_diag_26`, `syntax_diag_27` und `syntax_diag_28`).
+  - [ ] „eConsent“ in Benutzertexten auf „e-Consent“ vereinheitlichen, auch in Zusammensetzungen (z. B. `multilang_194` und `multilang_395`).
+  - [ ] „REDCap Consortium“ wie bei `shared_library_36` mit „REDCap-Konsortium“ übersetzen. Auch `dashboard_53` und Zusammensetzungen wie bei `check_056` prüfen.
+  - [ ] „Scheduling-Modul“ bei `training_res_19` und weiteren Vorkommen an „Planungsmodul“ bei `define_events_19` angleichen.
+  - [ ] „Feldmapping“ durch „Feldzuordnung“ ersetzen (vgl. `ws_44` und `data_export_tool_241`). Zusammensetzungen bei Bedarf auflösen und auch die zugehörigen Verben prüfen.
+  - [ ] „Mapping Helper“ bei `control_center_4894` als „Mapping-Hilfe“ bezeichnen. Bei „EHR Mapping Helper“ die Bezeichnung „EHR-Mapping-Hilfe“ wie bei `mapping_helper_01` verwenden.
+  - [ ] In CDP, DDP und DTS die Bezeichnungen für „Adjudication“, „Adjudicate Data“ und „Instant Adjudication“ auf „Adjudizierung“, „Daten adjudizieren“ und „Sofort-Adjudizierung“ abstimmen (z. B. `home_28`, `data_entry_378`, `ws_20`, `cdp_review_unavailable` und `cc_cdp_auto_adjudication_label`). In Statusangaben und Erläuterungen zwischen ausstehenden, übernommenen und ausgeschlossenen Werten unterscheiden (vgl. `ws_360`, `ws_368` und `ws_369`).

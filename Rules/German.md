@@ -40,6 +40,8 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tatsächlich verwendete deutsche Beschriftung übernehmen.
 
+Behalte die Eigennamen von Produkten, Diensten, Organisationen und Integrationen einschließlich ihrer offiziellen Schreibweise bei, sofern das Glossar keine abweichende Übersetzung vorgibt. Dies gilt beispielsweise für Twilio, Mosio, SendGrid, DocuSign und Google reCAPTCHA. Übersetze beschreibende Bestandteile außerhalb des Eigennamens und beachte bei deutschen Zusammensetzungen die Bindestrichregeln.
+
 Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs auf ein bestimmtes Projekt und der Sperrung eines Benutzerkontos. Verwende „Benutzerablauf“ und vergleichbare missverständliche Verkürzungen nicht.
 
 | Englisch | Deutsch | Hinweise |
@@ -47,6 +49,8 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
 | Account Expiration | Kontoablauf | Vom Ablauf des Projektzugriffs unterscheiden. |
 | Action Tag | Action Tag | Plural: Action Tags. |
+| Adjudicate Data | Daten adjudizieren | |
+| Adjudication | Adjudizierung | Verwende im Kontext von CDP, DDP und DTS einheitlich „Adjudizierung“ und „adjudizieren“. In erläuternden Texten kann der Vorgang zusätzlich als Prüfung und Entscheidung über die Übernahme externer Daten beschrieben werden. Unterscheide zwischen zur Prüfung ausstehenden, übernommenen und ausgeschlossenen Datenwerten. |
 | Advanced Logic | Erweiterte Logik | |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
 | Allocation Table | Zuteilungstabelle | Im Kontext der Randomisierung. |
@@ -55,16 +59,20 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | API Token | API-Token | Plural: API-Tokens. |
 | Arm | Arm | Plural: Arme. Technische Bezeichner und API-Parameter unverändert lassen. |
 | Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
+| Base Language | Basissprache | |
 | Branching Logic | Verzweigungslogik | Auch in Zusammensetzungen verwenden, z. B. „Verzweigungslogik-Editor“. |
 | Button | Button | „Schaltfläche“ vermeiden. |
 | Calculated Field | Berechnetes Feld | |
 | Calculation | Berechnung | |
 | Calculation Equation | Berechnungsformel | |
 | Classic Project | Klassisches Projekt | |
+| Clinical Data Interoperability Services | Clinical Data Interoperability Services | Abkürzung CDIS beibehalten. |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
+| Clinical Data Pull | Clinical Data Pull | Abkürzung CDP beibehalten. |
 | Codebook | Codebook | |
 | Completed | Abgeschlossen | Als Projektstatus großschreiben. |
 | Conditional Logic | Bedingte Logik | |
+| Consent Form | Einwilligungsformular | |
 | Control Center | Control Center | |
 | CSV Delimiter | CSV-Trennzeichen | |
 | Custom Rule | Benutzerdefinierte Regel | |
@@ -87,6 +95,7 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Data Query | Datenrückfrage / Datenabfrage | „Datenrückfrage“ im Data Resolution Workflow (DRW). „Datenabfrage“ bei Datenbankabfragen oder beim Abrufen von Daten. |
 | Data Resolution Workflow | Data Resolution Workflow | Abkürzung DRW beibehalten. |
 | Data Set / Dataset | Datenbestand | Verwende „Datensatz“ für „Record“ und „Datenbestand“ für „Data Set“ bzw. „Dataset“. Je nach Kontext kann auch „Datenmenge“, „Daten“ oder ein spezifischerer Begriff wie „Datenreihe“ bei Diagrammen angemessen sein. Vermeide Verwechslungen zwischen einem einzelnen Datensatz und einer Gesamtheit von Datensätzen. |
+| Data Transfer Service(s) | Data Transfer Service(s) | Abkürzung DTS beibehalten. |
 | Data Validation | Datenvalidierung | |
 | Data Viewing Rights | Datenanzeigerechte | |
 | Define My Events | Events definieren | |
@@ -94,19 +103,28 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Designate Instruments for My Events | Instrumente den Events zuweisen | |
 | Development | Entwicklung | Als Projektstatus. |
 | Discrepancy | Diskrepanz | |
+| Display Language | Anzeigesprache | |
 | Double Data Entry | Doppelerfassung | |
 | Draft Mode | Entwurfsmodus | |
+| Dynamic Data Pull | Dynamic Data Pull | Abkürzung DDP beibehalten. |
+| e-Consent | e-Consent | Schreibweise einschließlich Groß- und Kleinschreibung beibehalten. |
+| e-Consent Form | e-Consent-Formular | |
+| e-Consent Framework | e-Consent Framework | |
 | EHR | EHR | Abkürzung beibehalten, z. B. EHR-Zugriff. |
+| EHR Launch | EHR-Launch | |
 | Enter Draft Mode | Entwurfsmodus starten | |
 | E-signature | E-Signatur | Plural: E-Signaturen. |
 | Event | Event | Plural: Events. Im Kontext der longitudinalen Projektstruktur immer „Event“ verwenden. Bei allgemeinen Ereignissen kontextabhängig übersetzen. |
 | Event Name | Eventname | |
 | Expiration Date | Ablaufdatum | |
 | External Module | External Module | Plural: External Modules. |
+| FHIR Endpoint | FHIR-Endpunkt | |
+| FHIR Resource | FHIR-Ressource | |
 | Field | Feld | |
 | Field Annotation | Feldannotation | Von „Field Note“ (Feldnotiz) unterscheiden. |
 | Field Embedding | Feldeinbettung | |
 | Field Label | Feldlabel | |
+| Field Mapping | Feldzuordnung | „Map a field“ mit „Ein Feld zuordnen“ übersetzen, „Mapped fields“ mit „Zugeordnete Felder“. „Mapping“ in etablierten Funktionsnamen wie „EHR-Mapping-Hilfe“ beibehalten. |
 | Field Name | Feldname | Die Unterscheidung zwischen „Field Name“ und „Variable Name“ im englischen Original beibehalten. |
 | Field Note | Feldnotiz | Von „Field Annotation“ (Feldannotation) unterscheiden. |
 | Field Type | Feldtyp | |
@@ -124,20 +142,30 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Identifier | Identifikator | Verwende „Identifikator“ im Kontext identifizierender Informationen und der De-Identifizierung. Bei technischen Kennzeichnungen je nach Kontext „Kennung“, „ID“ oder den etablierten Fachbegriff verwenden. |
 | Identifier Field | Identifikatorfeld | |
 | Instance | Instanz | |
+| Instant Adjudication | Sofort-Adjudizierung | |
 | Instrument | Instrument | Siehe auch „Form“. |
 | Instrument Name | Instrumentname | |
+| Language File | Sprachdatei | |
+| Language File Updater | Sprachdatei-Updater | |
+| Language ID | Sprach-ID | |
+| Language Preference | Sprachpräferenz | |
+| Language Selector | Sprachauswahl | |
 | Live Filter | Live-Filter | |
 | Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
 | Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
 | Logic Editor | Logik-Editor | |
 | Longitudinal Project | Longitudinales Projekt | |
+| Mapping Helper | Mapping-Hilfe | „EHR Mapping Helper“ als „EHR-Mapping-Hilfe“ übersetzen. |
 | Matrix of Fields | Feldmatrix | |
 | Metadata | Metadaten | |
 | Missing Data Code | Missing Data Code | Plural: Missing Data Codes (MDCs). |
 | Missing Value | Fehlender Wert | |
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
 | Move to Production | In Produktion verschieben | |
+| Multi-Language Management | Multi-Language Management | Abkürzung MLM beibehalten. |
 | My Projects | Meine Projekte | |
+| MyCap | MyCap | |
+| MyCap Mobile App | MyCap Mobile App | |
 | No Access | Kein Zugriff | |
 | Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
 | Online Designer | Online Designer | |
@@ -145,6 +173,8 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | P.I. | P.I. | Abkürzung beibehalten. |
 | Participant | Teilnehmer | |
 | Participant List | Teilnehmerliste | |
+| PDF Auto-Archiver | PDF Auto-Archiver | Funktionsbezeichnung beibehalten. |
+| PDF Snapshot | PDF-Snapshot | |
 | Piping | Piping | Nicht übersetzen. |
 | Playground | Playground | Insbesondere „API Playground“ unverändert beibehalten. |
 | Pre-defined Rule | Vordefinierte Regel | |
@@ -180,6 +210,11 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Record List Cache | Datensatzlisten-Cache | |
 | Record Name | Datensatzname | Siehe auch „Record ID“. |
 | Record Status Dashboard | Datensatzstatus-Dashboard | |
+| REDCap Community | REDCap Community | |
+| REDCap Consortium | REDCap-Konsortium | |
+| REDCap Messenger | REDCap Messenger | |
+| REDCap Mobile App | REDCap Mobile App | |
+| REDCap Shared Library | REDCap Shared Library | |
 | Remove All Identifier Fields | Alle Identifikatorfelder entfernen | Bezeichnung des Exportrechts. |
 | Repeat Instance | Wiederholungsinstanz | Unterscheide zwischen der Wiederholbarkeit eines Instruments oder Events und einer konkreten Wiederholungsinstanz. Verwende „wiederholbar“ für die konfigurierte Eigenschaft und „Wiederholungsinstanz“ für eine konkrete Instanz. |
 | Repeating Event | Wiederholbares Event | Siehe auch „Repeat Instance“. |
@@ -191,7 +226,9 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Required Field | Pflichtfeld | |
 | Rich Text Editor | Rich-Text-Editor | |
 | Role | Rolle | |
+| Scheduling Module | Planungsmodul | |
 | Section Header | Abschnittsüberschrift | |
+| Send-It | Send-It | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
