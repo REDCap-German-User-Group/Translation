@@ -45,6 +45,7 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
 | Action Tag | Action Tag | Plural: Action Tags. |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
+| Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
 | Button | Button | „Schaltfläche“ vermeiden. |
 | Clinical Data Mart | Clinical Data Mart | Abkürzung CDM beibehalten. |
 | Codebook | Codebook | |
@@ -73,6 +74,8 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | No Access | Kein Zugriff | |
 | Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
 | P.I. | P.I. | Abkürzung beibehalten. |
+| Participant | Teilnehmer | |
+| Participant List | Teilnehmerliste | |
 | Piping | Piping | Nicht übersetzen. |
 | Playground | Playground | Insbesondere „API Playground“ unverändert beibehalten. |
 | Project | Projekt | |
@@ -80,6 +83,7 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Project Home | Projektstart | |
 | Project Home and Design | Projektverwaltung | |
 | Project Setup | Projekt-Setup | |
+| Public Survey Link | Öffentlicher Fragebogenlink | |
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
 | Record | Datensatz | Plural: Datensätze. |
@@ -90,6 +94,18 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
 | Survey | Fragebogen / Umfrage | Verwende „Fragebogen“, wenn das konkrete, als Survey bereitgestellte Instrument gemeint ist. Verwende „Umfrage“, wenn die Durchführung, Organisation, Teilnahme oder der allgemeine Vorgang einer Befragung im Vordergrund steht. Berücksichtige bei zusammengesetzten Begriffen die etablierte REDCap-Terminologie. |
+| Survey Access Code | Fragebogen-Zugangscode | |
+| Survey Completion | Fragebogenabschluss | |
+| Survey Distribution Tools | Umfrage-Verteilungstools | |
+| Survey Invitation | Umfrageeinladung | |
+| Survey Link | Fragebogenlink | |
+| Survey Login | Fragebogen-Login | |
+| Survey Page | Fragebogenseite | |
+| Survey Participant | Umfrageteilnehmer | |
+| Survey Queue | Fragebogenliste | |
+| Survey Response | Fragebogenantwort | |
+| Survey Settings | Umfrageeinstellungen | |
+| Survey Status | Fragebogenstatus | Aktiv- oder Offline-Status des Fragebogens. Vom Bearbeitungsstatus einer einzelnen Antwort unterscheiden. |
 | Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
 | Tutorials | Tutorials | Singular: Tutorial. |
 | User | Benutzer | |

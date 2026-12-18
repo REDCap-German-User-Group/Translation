@@ -29,3 +29,8 @@ Am 4. Oktober 2022 wurde in Commit `db46936` angeregt, die Terminologie mit ande
   - Für das Bild einer Unterschrift bei `survey_1147` „Unterschrift“ statt „Signatur“ verwenden. Dabei E-Signaturen und kryptografische Signaturen gesondert behandeln.
   - Die Funktionsbezeichnung „Wiederholte Instrumente und Events“ auf „Wiederholbare Instrumente und Events“ umstellen, insbesondere bei `setup_146` und `rep_forms_events_01`. Verweise, gebeugte Formen und Einzahlvarianten (u. a. `design_1105`, `design_1106`) im Kontext prüfen. Zwischen der Möglichkeit einer Wiederholung und einer tatsächlich erfolgten Wiederholung unterscheiden.
   - Zusammensetzungen mit „Survey“ auf einheitliche Verwendung von „Fragebogen“ und „Umfrage“ im jeweiligen Kontext prüfen.
+    - [ ] „Survey Queue“ und „Umfrage-Warteschlange“ als „Fragebogenliste“ bezeichnen. Auch Links und Verweise prüfen (`survey_505`, `survey_512`, `piping_16`, `multilang_458`).
+    - [ ] „Fragebogenlink“ statt „Umfragelink“ verwenden, einschließlich „Öffentlicher Fragebogenlink“ (`survey_124`, `api_58`, `survey_1118`, `survey_279`).
+    - [ ] „Fragebogen-Zugangscode“ (`survey_628`), „Fragebogen-Login“ (`survey_573`) und „Umfrage-Verteilungstools“ (`app_24`) samt Verweisen vereinheitlichen.
+    - [ ] „Fragebogenstatus“ für den Aktiv- oder Offline-Status verwenden (`survey_374`). „Umfrageeinstellungen“ beibehalten (`survey_314`, `multilang_63`).
+    - [ ] „Fragebogenteilnehmer“ bei `dashboard_73` durch „Umfrageteilnehmer“ ersetzen. „Fragebogenantwort“ und „Fragebogenabschluss“ auch in Zusammensetzungen prüfen (`survey_1497`, `survey_747`).
