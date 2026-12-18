@@ -38,6 +38,8 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Fixe Begriffe
 
+Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tatsächlich verwendete deutsche Beschriftung übernehmen.
+
 | Englisch | Deutsch | Hinweise |
 |---|---|---|
 | Access Control Group | Access Control Group | Abkürzung ACG beibehalten. Zusammensetzungen mit Bindestrich, z. B. ACG-Zuweisung, ACG-Konformität, ACG-Name. |
@@ -66,14 +68,19 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 | Instrument | Instrument | Siehe auch „Form“. |
 | Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
 | Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
+| Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
+| My Projects | Meine Projekte | |
+| No Access | Kein Zugriff | |
+| Notification | Benachrichtigung | Die Unterscheidung zwischen „Alert“ (Alarm) und „Notification“ (Benachrichtigung) beibehalten. „Alerts & Notifications“ als „Alarme & Benachrichtigungen“ übersetzen. |
+| P.I. | P.I. | Abkürzung beibehalten. |
+| Piping | Piping | Nicht übersetzen. |
+| Playground | Playground | Insbesondere „API Playground“ unverändert beibehalten. |
+| Project | Projekt | |
+| Project Dashboard | Projekt-Dashboard | |
+| Project Home | Projektstart | |
+| Project Home and Design | Projektverwaltung | |
+| Project Setup | Projekt-Setup | |
 
-- Notification = Benachrichtigung
-- P.I. = P.I.
-- Piping = Piping
-- Playground = Spielwiese
-- Project = Projekt
-- Project Dashboard = Projekt-Dashboard
-- Project Home and Design = Projektverwaltung
 - Setup = Setup (Menü Projektverwaltung)
 - Record = Datensatz
 - Report = Report (bisher: Berichte)
@@ -87,11 +94,9 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 
 ## Häufige REDCap-Begriffe / Stil
 
-- No Access: "Kein Zugriff"; Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten".
-- Mobile App bleibt meist "Mobile App"; in Zusammensetzungen auch "Mobile-App-...".
+- Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten".
 - Record List Cache = Datensatzlisten-Cache; Rapid Retrieval bleibt "Rapid Retrieval".
 - Repeating Instruments and Events = "wiederholte Instrumente und Events".
-- "My Projects" = "Meine Projekte"; "Project Setup" = "Projekt-Setup"; "Project Home" = "Projektstart".
 - Bei API-, Datenbank-, PHP-, MySQL-/MariaDB- und ähnlichen technischen Fehlermeldungen Fachbegriffe, Dateinamen, SQL-Optionen und Konfigurationswerte unverändert lassen.
 
 
