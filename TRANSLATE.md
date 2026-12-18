@@ -58,10 +58,14 @@ Resolve all validation errors and review findings before merging. Repeat validat
 ## 4. Merge the translations
 
 ```bash
-php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini
+php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini --insert-only
 ```
 
-Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated after the merge. They are review aids and should remain unstaged.
+If any batch key already exists in the target, the tool reports the conflicting keys and stops without writing the file. Investigate the discrepancy and repeat validation after any corrections. Do not retry without `--insert-only`.
+
+Verify that the number of inserted keys matches the validated batch size and that no keys were replaced. Preserve existing translations, comments and unrelated changes in `Translation/German.ini`. Do not reformat or reorder unrelated entries.
+
+Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated and unstaged as review aids.
 
 ## 5. Update and validate the translation header
 

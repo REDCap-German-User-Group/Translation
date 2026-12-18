@@ -63,21 +63,15 @@ php Tools/check_language_file.php Translation/German.ini
 
 Autor: **Günther Rezniczek**
 
-PHP Skript zum Einfügen neuer Übersetzungen in ein bestehendes Language File.
-Bereits vorhandene Schlüssel werden ersetzt, fehlende Schlüssel werden in der Nähe
-passender vorhandener Schlüssel eingefügt. Die Sortierung berücksichtigt
-Unterstrich-getrennte Schlüsselbestandteile und numerische Suffixe numerisch
-(`prefix_9` vor `prefix_10`). Nach dem Merge wird geprüft, ob die erzeugte Datei
-durch PHP parsbar ist.
+Das Skript fügt neue Übersetzungen in eine bestehende Sprachdatei ein. Neue Schlüssel werden in der Nähe passender Einträge einsortiert. Numerische Bestandteile werden nach ihrem Zahlenwert geordnet (`prefix_9` vor `prefix_10`). Vor dem Schreiben prüft das Skript, ob PHP die zusammengeführte Datei einlesen kann.
 
-Aufruf, wenn das aktuelle Verzeichnis das Repository-Root ist:
+Für eine bestimmte REDCap-Version `--insert-only` verwenden. Wenn mindestens ein Schlüssel aus der neuen Datei bereits in der Zieldatei vorhanden ist, meldet das Skript alle betroffenen Schlüssel und bricht ab, ohne die Zieldatei zu ändern.
 
 ```bash
-php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini
+php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini --insert-only
 ```
 
-Mit `--dry-run` kann geprüft werden, wie viele Schlüssel eingefügt bzw. ersetzt
-würden, ohne die Zieldatei zu schreiben:
+Ohne `--insert-only` ersetzt das Skript vorhandene Übersetzungen mit gleichem Schlüssel. Mit `--dry-run` lässt sich der Vorgang in beiden Modi prüfen, ohne die Zieldatei zu schreiben.
 
 ```bash
 php Tools/merge_language_file.php Todo/German_NEW.ini Translation/German.ini --dry-run

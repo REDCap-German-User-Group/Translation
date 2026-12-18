@@ -4,16 +4,20 @@ if (PHP_SAPI !== 'cli') {
 	exit("This script is intended for CLI use only.\n");
 }
 
-$usage = "Usage: php Tools/merge_language_file.php <new-language-file> <target-language-file> [--dry-run]\n";
+$usage = "Usage: php Tools/merge_language_file.php <new-language-file> <target-language-file> [--insert-only] [--dry-run]\n";
+$options = array_slice($argv, 3);
 
-if ($argc < 3 || $argc > 4 || ($argc === 4 && $argv[3] !== '--dry-run')) {
+$unknownOptions = array_diff($options, array('--insert-only', '--dry-run'));
+$duplicateOptions = count($options) !== count(array_unique($options));
+if ($argc < 3 || $unknownOptions || $duplicateOptions) {
 	fwrite(STDERR, $usage);
 	exit(1);
 }
 
 $newLanguageFile = $argv[1];
 $targetLanguageFile = $argv[2];
-$dryRun = $argc === 4 && $argv[3] === '--dry-run';
+$insertOnly = in_array('--insert-only', $options, true);
+$dryRun = in_array('--dry-run', $options, true);
 
 if (!is_readable($newLanguageFile)) {
 	fwrite(STDERR, "Unable to read new language file: $newLanguageFile\n");
@@ -31,6 +35,22 @@ $targetContents = file_get_contents($targetLanguageFile);
 if ($newContents === false || $targetContents === false) {
 	fwrite(STDERR, "Unable to read one or more input files.\n");
 	exit(1);
+}
+
+if ($insertOnly) {
+	// PHP can recognize keys that the line-based layout parser misses, such as indented keys.
+	$incoming = @parse_ini_string($newContents);
+	$existing = @parse_ini_string($targetContents);
+	if ($incoming === false || $existing === false) {
+		fwrite(STDERR, "One or both input files are not parseable by PHP.\n");
+		exit(1);
+	}
+
+	$conflicts = array_intersect_key($incoming, $existing);
+	if ($conflicts) {
+		fwrite(STDERR, "Cannot merge with --insert-only. Keys already in target: " . implode(', ', array_keys($conflicts)) . "\n");
+		exit(1);
+	}
 }
 
 $newEntries = parseLanguageEntries($newContents, true);
@@ -82,6 +102,16 @@ $parsed = @parse_ini_string($mergedContents);
 if ($parsed === false) {
 	fwrite(STDERR, "Merged language file is not parseable by PHP.\n");
 	exit(1);
+}
+
+if ($insertOnly) {
+	$expected = $existing + $incoming;
+	ksort($expected, SORT_STRING);
+	ksort($parsed, SORT_STRING);
+	if ($replaced !== 0 || $inserted !== count($incoming) || $parsed !== $expected) {
+		fwrite(STDERR, "Insert-only merge would change entries beyond the requested insertions.\n");
+		exit(1);
+	}
 }
 
 if (!$dryRun && file_put_contents($targetLanguageFile, $mergedContents) === false) {
