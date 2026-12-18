@@ -4,14 +4,15 @@ if (PHP_SAPI !== 'cli') exit("CLI only.\n");
 require_once __DIR__ . '/language_updater_common.php';
 
 $root = dirname(__DIR__);
-$usage = "Usage: php Tools/update_language_header.php X.Y.Z [--target FILE] [--snapshot FILE] [--date YYYY-MM-DD]\n";
+$usage = "Usage: php Tools/update_language_header.php X.Y.Z [--target FILE] [--snapshot FILE] [--batch FILE] [--date YYYY-MM-DD]\n";
 try {
 	if ($argc < 2) throw new RuntimeException($usage);
 	$version = $argv[1];
 	languageUpdaterVersion($version);
-	$options = languageUpdaterOptions(array_slice($argv, 2), array('--target', '--snapshot', '--date'));
+	$options = languageUpdaterOptions(array_slice($argv, 2), array('--target', '--snapshot', '--batch', '--date'));
 	$target = $options['--target'] ?? "$root/Translation/German.ini";
 	$snapshot = $options['--snapshot'] ?? "$root/Todo/English_Keys.json";
+	$batch = $options['--batch'] ?? "$root/Todo/English_NEW.ini";
 	$date = $options['--date'] ?? (new DateTimeImmutable('now', new DateTimeZone('Europe/Berlin')))->format('Y-m-d');
 	if (!preg_match('/^(\d{4})-(\d{2})-(\d{2})$/D', $date, $parts) || !checkdate((int) $parts[2], (int) $parts[3], (int) $parts[1])) {
 		throw new RuntimeException("Invalid date: $date");
@@ -37,6 +38,9 @@ try {
 		$english[$key] = true;
 	}
 	if ($english === array()) throw new RuntimeException('English key snapshot is empty.');
+	$batchEntries = @parse_ini_file($batch);
+	if ($batchEntries === false) throw new RuntimeException("Unable to read or parse the English batch: $batch");
+	$missing = array_keys(array_diff_key($batchEntries, $before));
 	$unused = array_keys(array_diff_key($before, $english));
 	usort($unused, 'strnatcmp');
 	if (!preg_match('/^([A-Za-z0-9_.:-]+)\s*=/m', $contents, $match, PREG_OFFSET_CAPTURE)) {
@@ -80,6 +84,9 @@ try {
 	$updated = implode("\n", $kept) . "\n\n" . $body;
 	if (@parse_ini_string($updated) !== $before) throw new RuntimeException('Header update changed language entries.');
 	languageUpdaterWrite($target, $updated);
+	if ($missing) {
+		fwrite(STDERR, "Warning: Missing German translations from the current batch (" . count($missing) . "): " . implode(', ', $missing) . "\n");
+	}
 	echo "Updated $target for REDCap $version on $date; " . count($unused) . " unused keys retained.\n";
 } catch (Throwable $e) {
 	fwrite(STDERR, $e->getMessage() . "\n");

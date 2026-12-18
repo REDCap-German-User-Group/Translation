@@ -27,16 +27,18 @@ If no English keys are missing, skip steps 2–4 and continue with the translati
 
 ## 2. Translate the batch
 
-Translate every entry in `Todo/English_NEW.ini` into `Todo/German_NEW.ini`. Consult [Translation/German.ini](Translation/German.ini) for established terminology and phrasing.
+Translate all keys fetched into `Todo/English_NEW.ini` unless specific omissions have been explicitly approved. Preserve the English source batch unchanged for review. Write the translations to `Todo/German_NEW.ini`. Consult [Translation/German.ini](Translation/German.ini) for established terminology and phrasing.
 
 - Preserve all language keys exactly.
-- The completed German batch must contain exactly the keys present in the current English batch.
+- The completed German batch must contain exactly the keys in the current English batch, excluding only explicitly approved omissions.
 - Reuse existing German translations for matching keys where appropriate, after reviewing them against the current English source and translation rules.
 - Do not modify `Translation/German.ini` during this step.
 
 If `Todo/German_NEW.ini` contains entries outside the current English batch, preserve any uncommitted translation work before regenerating the batch. Do not silently discard unrelated translations.
 
 ## 3. Validate the translation batch
+
+For explicitly approved omissions, use a temporary copy of the English batch without those keys as the validator’s first input file. Keep the original batch intact for step 5. If all keys were explicitly omitted, skip the merge in step 4.
 
 ```bash
 php Tools/check_translation_batch.php Todo/English_NEW.ini Todo/German_NEW.ini --strict
@@ -69,12 +71,20 @@ Keep `Todo/English_NEW.ini` and `Todo/German_NEW.ini` populated and unstaged as 
 
 ## 5. Update and validate the translation header
 
-Set the version, local date, and unused-key comment in the full German file. The tool computes unused keys from the endpoint's English key set and the **local** German file. It retains all unused translations for older REDCap branches:
-
 ```bash
 php Tools/update_language_header.php X.Y.Z
 php Tools/check_language_file.php Translation/German.ini
 ```
+
+The header tool updates the REDCap version, current date (Europe/Berlin) and list of unused translation keys using the English key snapshot generated in step 1.
+
+Retain unused translations for compatibility with older REDCap branches.
+
+Aim for complete translation coverage. REDCap falls back to the built-in English strings for missing translations, so deliberate omissions are permissible.
+
+The tool checks only the keys in `Todo/English_NEW.ini` for missing translations in `Translation/German.ini`. If it reports missing translations from the current batch, investigate the cause. Unless the omissions have already been explicitly approved, ask whether they are intentional before proceeding.
+
+Verify that the header contains the requested version and correct date and that the complete German language file passes PHP parsing validation.
 
 ## 6. Prepare the local submission helper
 

@@ -8,6 +8,8 @@ Autor: **Günther Rezniczek & ChatGPT/Codex**
 
 Nach Übersetzung und Merge aktualisiert `update_language_header.php` die Version, das Datum und die Liste der in dieser REDCap-Version ungenutzten Schlüssel. Ungenutzte Übersetzungen bleiben für LTS-Versionen erhalten.
 
+Für die Prüfung auf fehlende Übersetzungen vergleicht das Skript nur die Schlüssel aus `Todo/English_NEW.ini` mit der lokalen `German.ini`. Fehlende Schlüssel werden mit ihrer Anzahl als Warnung ausgegeben. Die Aktualisierung bleibt erfolgreich. Bei einer leeren englischen Datei entfällt die Warnung. Mit `--batch FILE` lässt sich ein anderer Pfad für die englische Datei angeben.
+
 ```bash
 php Tools/fetch_language_json.php 17.5.0
 php Tools/update_language_header.php 17.5.0
