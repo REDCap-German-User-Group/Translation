@@ -51,3 +51,9 @@ Am 4. Oktober 2022 wurde in Commit `db46936` angeregt, die Terminologie mit ande
   - [ ] „Datenansichtsrechte“ an „Datenanzeigerechte“ bei `rights_373` angleichen (z. B. `access_control_groups_122`, `design_1362` und `draft_mode_31`).
   - [ ] „Benutzerablauf“ und „Projektablauf des Benutzers“ durch eindeutige Angaben zum Ablauf des Zugriffs ersetzen (z. B. `rights_201`, `rights_203`, `rights_204` und `rights_425`). Vom Ablauf oder der Sperrung des Benutzerkontos unterscheiden.
   - [ ] „Benutzerberechtigungen“ durch „Benutzerrechte“ ersetzen, wo „User Privileges“ und „User Rights“ dieselben REDCap-Rechte bezeichnen (z. B. `rights_153`, `rights_178` und `rights_390`).
+  - [ ] „Datensatz“ für „Data Set“ bzw. „Dataset“ insbesondere in der API-Dokumentation und beim Datenimport prüfen (z. B. `api_docs_085` und `data_import_tool_296`). Bei einer Gesamtheit von Datensätzen je nach Kontext „Datenbestand“ oder „Daten“ verwenden, z. B. „die Daten eines Reports“. „Datenreihen“ bei `syntax_catalog_35` beibehalten.
+  - [ ] Verweise auf das „Data Comparison Tool“ wie „Datenvergleichs-Tool“ bei `data_comp_tool_48` an die Menübezeichnung „Datenvergleich“ bei `app_02` angleichen.
+  - [ ] „Report-Name“ bei `report_builder_42` und weiteren Vorkommen auf „Reportname“ vereinheitlichen (vgl. `rewards_report_report_name_optional`).
+  - [ ] „Datei-Upload“ und „Datei-Download“ einheitlich schreiben (vgl. `info_29` und `sendit_41`). Auch Feldtypen und Zusammensetzungen prüfen, z. B. „File-Upload-Felder“ bei `alerts_166` in „Datei-Upload-Felder“ ändern.
+  - [ ] „Rich Text Editor“ bei `design_783` und weiteren Vorkommen an „Rich-Text-Editor“ bei `multilang_90` angleichen.
+  - [ ] „Identifier“ im Kontext prüfen. Zwischen „Identifikator“ bei identifizierenden Informationen (z. B. `data_export_tool_92`) und technischen Bezeichnungen wie „Kennung“ (z. B. `cdis_pm_ehr_manager_review_field_identifier`) unterscheiden.

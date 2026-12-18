@@ -49,7 +49,10 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Action Tag | Action Tag | Plural: Action Tags. |
 | Advanced Logic | Erweiterte Logik | |
 | Alert | Alarm | Im Zusammenhang mit der REDCap-Funktion „Alerts & Notifications“ als „Alarm“ übersetzen. Bei allgemeinen Warnmeldungen kontextabhängig übersetzen. Alert logs → Alarm-Logs. |
+| Allocation Table | Zuteilungstabelle | Im Kontext der Randomisierung. |
 | Analysis/Cleanup | Analyse/Bereinigung | |
+| API Request | API-Anfrage | Von „API Call“ („API-Aufruf“) unterscheiden. |
+| API Token | API-Token | Plural: API-Tokens. |
 | Arm | Arm | Plural: Arme. Technische Bezeichner und API-Parameter unverändert lassen. |
 | Automated Survey Invitations | Automatisierte Umfrageeinladungen | |
 | Branching Logic | Verzweigungslogik | Auch in Zusammensetzungen verwenden, z. B. „Verzweigungslogik-Editor“. |
@@ -63,18 +66,27 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Completed | Abgeschlossen | Als Projektstatus großschreiben. |
 | Conditional Logic | Bedingte Logik | |
 | Control Center | Control Center | |
+| CSV Delimiter | CSV-Trennzeichen | |
 | Custom Rule | Benutzerdefinierte Regel | |
 | DAG Switcher | DAG Switcher | |
 | Data Access Group | Zugriffsgruppe | Abkürzungen DAG und DAGs beibehalten. |
 | Data Collection | Datenerhebung | |
+| Data Comparison Tool | Datenvergleich | |
 | Data Dictionary | Data Dictionary | REDCap-spezifischen Begriff unverändert beibehalten. In Zusammensetzungen Bindestriche verwenden, z. B. Data-Dictionary-Import. |
 | Data Entry | Dateneingabe | |
 | Data Entry Form | Eingabeformular | |
+| Data Entry Trigger | Dateneingabe-Trigger | Abkürzung DET beibehalten, wo sie im Original verwendet wird. |
+| Data Export | Datenexport | |
 | Data Export Rights | Datenexportrechte | |
+| Data Exports, Reports, and Stats | Datenexporte, Reports und Statistiken | Bezeichnung in der Navigation. |
+| Data History | Datenhistorie | |
+| Data Import | Datenimport | |
+| Data Import Tool | Datenimport-Tool | |
 | Data Quality | Datenqualität | |
 | Data Quality Rule | Datenqualitätsregel | |
 | Data Query | Datenrückfrage / Datenabfrage | „Datenrückfrage“ im Data Resolution Workflow (DRW). „Datenabfrage“ bei Datenbankabfragen oder beim Abrufen von Daten. |
 | Data Resolution Workflow | Data Resolution Workflow | Abkürzung DRW beibehalten. |
+| Data Set / Dataset | Datenbestand | Verwende „Datensatz“ für „Record“ und „Datenbestand“ für „Data Set“ bzw. „Dataset“. Je nach Kontext kann auch „Datenmenge“, „Daten“ oder ein spezifischerer Begriff wie „Datenreihe“ bei Diagrammen angemessen sein. Vermeide Verwechslungen zwischen einem einzelnen Datensatz und einer Gesamtheit von Datensätzen. |
 | Data Validation | Datenvalidierung | |
 | Data Viewing Rights | Datenanzeigerechte | |
 | Define My Events | Events definieren | |
@@ -99,20 +111,28 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Field Note | Feldnotiz | Von „Field Annotation“ (Feldannotation) unterscheiden. |
 | Field Type | Feldtyp | |
 | Field Validation | Feldvalidierung | |
+| File Download | Datei-Download | Aktion: „Datei herunterladen“. |
 | File Repository | Datei-Repository | |
+| File Upload | Datei-Upload | Aktion: „Datei hochladen“. |
+| File Upload Field | Datei-Upload-Feld | |
+| Filter Logic | Filterlogik | |
 | Form | Formular | Die im englischen Original verwendete Unterscheidung zwischen „Form“ und „Instrument“ beibehalten. Die Begriffe nicht eigenmächtig vereinheitlichen. |
 | Form Display Logic | Form Display Logic | Abkürzung FDL beibehalten. |
 | Full Access | Vollzugriff | |
 | Full Data Set | Vollständiger Datenbestand | |
 | Home | Start | Im Menü „Projektverwaltung“. |
+| Identifier | Identifikator | Verwende „Identifikator“ im Kontext identifizierender Informationen und der De-Identifizierung. Bei technischen Kennzeichnungen je nach Kontext „Kennung“, „ID“ oder den etablierten Fachbegriff verwenden. |
+| Identifier Field | Identifikatorfeld | |
 | Instance | Instanz | |
 | Instrument | Instrument | Siehe auch „Form“. |
 | Instrument Name | Instrumentname | |
+| Live Filter | Live-Filter | |
 | Lock / Locking | Sperre / Sperren | Aktion: „Sperren“ / „Entsperren“ (Lock / Unlock). Zustand: „Gesperrt“ / „Entsperrt“ (Locked / Unlocked). Substantiv: „Sperre“ (Lock). Vorgang: „Sperrung“ oder „Sperren“ (Locking). |
 | Logging | Logging | Zusammensetzungen mit „-Log“, z. B. E-Mail-Log. |
 | Logic Editor | Logik-Editor | |
 | Longitudinal Project | Longitudinales Projekt | |
 | Matrix of Fields | Feldmatrix | |
+| Metadata | Metadaten | |
 | Missing Data Code | Missing Data Code | Plural: Missing Data Codes (MDCs). |
 | Missing Value | Fehlender Wert | |
 | Mobile App | Mobile App | Bei Zusammensetzungen mit Bindestrichen, z. B. Mobile-App-Übersicht. |
@@ -143,8 +163,15 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Project Setup | Projekt-Setup | |
 | Project Status | Projektstatus | |
 | Project Title | Projekttitel | |
+| Project XML File | Projekt-XML-Datei | |
+| Public Report | Öffentlicher Report | |
 | Public Survey Link | Öffentlicher Fragebogenlink | |
+| Randomization | Randomisierung | |
+| Randomization Model | Randomisierungsmodell | |
 | Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
+| Raw Data | Rohdaten | |
+| Raw Data Value | Rohdatenwert | |
+| Raw Value | Rohwert | |
 | Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
 | Real-time Execution | Echtzeit-Ausführung | |
 | Record | Datensatz | Plural: Datensätze. |
@@ -153,17 +180,22 @@ Unterscheide zwischen dem Ablauf eines Benutzerkontos, dem Ablauf des Zugriffs a
 | Record List Cache | Datensatzlisten-Cache | |
 | Record Name | Datensatzname | Siehe auch „Record ID“. |
 | Record Status Dashboard | Datensatzstatus-Dashboard | |
+| Remove All Identifier Fields | Alle Identifikatorfelder entfernen | Bezeichnung des Exportrechts. |
 | Repeat Instance | Wiederholungsinstanz | Unterscheide zwischen der Wiederholbarkeit eines Instruments oder Events und einer konkreten Wiederholungsinstanz. Verwende „wiederholbar“ für die konfigurierte Eigenschaft und „Wiederholungsinstanz“ für eine konkrete Instanz. |
 | Repeating Event | Wiederholbares Event | Siehe auch „Repeat Instance“. |
 | Repeating Instrument | Wiederholbares Instrument | Siehe auch „Repeat Instance“. |
 | Repeating Instruments and Events | Wiederholbare Instrumente und Events | |
 | Report | Report | Plural: Reports. Bei REDCap-Reports „Bericht“ vermeiden. |
+| Report ID | Report-ID | |
+| Report Name | Reportname | |
 | Required Field | Pflichtfeld | |
+| Rich Text Editor | Rich-Text-Editor | |
 | Role | Rolle | |
 | Section Header | Abschnittsüberschrift | |
 | Setup | Setup | Im Menü „Projektverwaltung“. |
 | Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
 | Smart Variables | Smart Variables | Singular: Smart Variable. |
+| Snapshot | Snapshot | Plural: Snapshots. |
 | Special Function | Spezialfunktion | |
 | Stop Action | Stop Action | Plural: Stop Actions. „Stop-Aktion“ vermeiden. |
 | Submit Changes for Review | Änderungen zur Prüfung einreichen | |
