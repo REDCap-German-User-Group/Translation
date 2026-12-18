@@ -1,6 +1,5 @@
 # Instructions
 
-You work primarily in the [Todo](Todo/) folder of this repository unless explicitly instructed otherwise.
 For any translation task from English to German, consult the rules as described in [Rules/German.md](Rules/German.md).
 
 For a versioned translation request, follow [TRANSLATE.md](TRANSLATE.md) to fetch the source strings first.
