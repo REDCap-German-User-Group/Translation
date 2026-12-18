@@ -25,3 +25,7 @@ Am 4. Oktober 2022 wurde in Commit `db46936` angeregt, die Terminologie mit ande
   - Für „Full Data Set“ bei `rights_49` und `access_control_groups_62` „Vollständiger Datenbestand“ verwenden. Andere Vorkommen von „vollständiger Datensatz“ einzeln prüfen.
   - „Externe Module“ bei `global_142` durch „External Modules“ ersetzen.
   - Bei „Event“ und „Ereignis“, „Formular“ und „Instrument“ sowie „Sperre“, „Sperren“ und „Sperrung“ den Verwendungskontext berücksichtigen.
+  - Bei `rights_61` „Nur Lesen“ durch „Schreibgeschützt“ ersetzen und weitere Berechtigungsbezeichnungen auf einheitliche Verwendung prüfen.
+  - Für das Bild einer Unterschrift bei `survey_1147` „Unterschrift“ statt „Signatur“ verwenden. Dabei E-Signaturen und kryptografische Signaturen gesondert behandeln.
+  - Die Funktionsbezeichnung „Wiederholte Instrumente und Events“ auf „Wiederholbare Instrumente und Events“ umstellen, insbesondere bei `setup_146` und `rep_forms_events_01`. Verweise, gebeugte Formen und Einzahlvarianten (u. a. `design_1105`, `design_1106`) im Kontext prüfen. Zwischen der Möglichkeit einer Wiederholung und einer tatsächlich erfolgten Wiederholung unterscheiden.
+  - Zusammensetzungen mit „Survey“ auf einheitliche Verwendung von „Fragebogen“ und „Umfrage“ im jeweiligen Kontext prüfen.

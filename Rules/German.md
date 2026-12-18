@@ -80,23 +80,24 @@ Bei Verweisen auf Menüpunkte, Tabs und andere Navigationselemente immer die tat
 | Project Home | Projektstart | |
 | Project Home and Design | Projektverwaltung | |
 | Project Setup | Projekt-Setup | |
-
-- Setup = Setup (Menü Projektverwaltung)
-- Record = Datensatz
-- Report = Report (bisher: Berichte)
-- Signature = Unterschrift
-- Smart Variables = Smart Variables
-- Survey = Kontextabhängig: Fragebogen (konkretes einzelnes Instrument) / Umfrage (Akt des Umfrage-Durchführens)
-- Tool = Tool (immer mit Bindestrich, z.B. Datenimport-Tool) oder weglassen (Datenimport, Datenvergleich)
-- Tutorials = Tutorials
-- User = Benutzer
-- User Rights = Benutzerrechte
+| Rapid Retrieval | Rapid Retrieval | Nicht übersetzen. |
+| Read Only | Schreibgeschützt | Bei Zugriffsrechten und Berechtigungen. |
+| Record | Datensatz | Plural: Datensätze. |
+| Record List Cache | Datensatzlisten-Cache | |
+| Repeating Instruments and Events | Wiederholbare Instrumente und Events | |
+| Report | Report | Plural: Reports. Bei REDCap-Reports „Bericht“ vermeiden. |
+| Setup | Setup | Im Menü „Projektverwaltung“. |
+| Signature | Unterschrift | Von „E-Signatur“ (E-signature) und „digitale Signatur“ (cryptographic signature) unterscheiden. |
+| Smart Variables | Smart Variables | Singular: Smart Variable. |
+| Survey | Fragebogen / Umfrage | Verwende „Fragebogen“, wenn das konkrete, als Survey bereitgestellte Instrument gemeint ist. Verwende „Umfrage“, wenn die Durchführung, Organisation, Teilnahme oder der allgemeine Vorgang einer Befragung im Vordergrund steht. Berücksichtige bei zusammengesetzten Begriffen die etablierte REDCap-Terminologie. |
+| Tool | Tool | In Zusammensetzungen mit Bindestrich, z. B. Datenimport-Tool. Gegebenenfalls weglassen, z. B. Datenimport oder Datenvergleich. |
+| Tutorials | Tutorials | Singular: Tutorial. |
+| User | Benutzer | |
+| User Rights | Benutzerrechte | |
+| View & Edit | Anzeigen & Bearbeiten | Bei Zugriffsrechten und Berechtigungen. |
 
 ## Häufige REDCap-Begriffe / Stil
 
-- Read Only: "Schreibgeschützt"; View & Edit: "Anzeigen & Bearbeiten".
-- Record List Cache = Datensatzlisten-Cache; Rapid Retrieval bleibt "Rapid Retrieval".
-- Repeating Instruments and Events = "wiederholte Instrumente und Events".
 - Bei API-, Datenbank-, PHP-, MySQL-/MariaDB- und ähnlichen technischen Fehlermeldungen Fachbegriffe, Dateinamen, SQL-Optionen und Konfigurationswerte unverändert lassen.
 
 
