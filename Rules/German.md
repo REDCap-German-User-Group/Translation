@@ -35,7 +35,6 @@ Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige
 - Dokumentiere solche Abhängigkeiten unmittelbar oberhalb jedes betroffenen Sprachstrings durch einen englischsprachigen INI-Kommentar nach dem etablierten Muster (`; key_a is concatenated with strings key_b, key_c, ...`). Benenne die beteiligten Sprachschlüssel und gegebenenfalls die dynamisch eingefügten Werte.
 - Kommentiere ausschließlich tatsächliche Abhängigkeiten zwischen Satzfragmenten. Eigenständige semantische Einheiten, die lediglich gemeinsam ausgegeben werden, benötigen keinen solchen Kommentar.
 - Prüfe bei mehrfach verwendeten Sprachstrings die relevanten Verwendungsstellen. Die Übersetzung muss in allen betroffenen Kontexten funktionieren. Weise auf unauflösbare Konflikte hin, anstatt stillschweigend einen Verwendungskontext zu bevorzugen.
-- Bei den neuen Block-Dateien (`en_block_*.ini` -> `de_block_*.ini`) nur die jeweilige Zieldatei schreiben. Danach prüfen: gleiche Anzahl Keys, gleiche Key-Reihenfolge, Platzhalter/Action-Tags unverändert, keine fehlerhaften Quotes.
 
 ## Fixe Begriffe
 
