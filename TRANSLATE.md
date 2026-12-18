@@ -27,7 +27,14 @@ If no English keys are missing, skip translation and merging. Continue with the 
 
 ## 2. Translate the batch
 
-Translate every entry in `Todo/English_NEW.ini` into [Todo/German_NEW.ini](Todo/German_NEW.ini). Follow [Rules/German.md](Rules/German.md), preserve keys, placeholders, action tags, and intentional markup, and consult [Translation/German.ini](Translation/German.ini) for terminology. If `German_NEW.ini` already has content, add new keys and replace existing keys as needed. Keep its keys in natural order (`prefix_9` before `prefix_10`).
+Translate every entry in `Todo/English_NEW.ini` into `Todo/German_NEW.ini`. Consult [Translation/German.ini](Translation/German.ini) for established terminology and phrasing.
+
+- Preserve all language keys exactly.
+- The completed German batch must contain exactly the keys present in the current English batch.
+- Reuse existing German translations for matching keys where appropriate, after reviewing them against the current English source and translation rules.
+- Do not modify `Translation/German.ini` during this step.
+
+If `Todo/German_NEW.ini` contains entries outside the current English batch, preserve any uncommitted translation work before regenerating the batch. Do not silently discard unrelated translations.
 
 ## 3. Validate and merge the translations
 

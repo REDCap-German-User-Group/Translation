@@ -10,6 +10,6 @@ When asked to prepare the German translation for a specific REDCap version, foll
 
 ## Standalone translation batches
 
-Read [Todo/English_NEW.ini](Todo/English_NEW.ini) and update [Todo/German_NEW.ini](Todo/German_NEW.ini). Preserve existing entries, replace matching keys, and maintain natural key ordering (e.g., `prefix_9` before `prefix_10`).
+Read [Todo/English_NEW.ini](Todo/English_NEW.ini) and update [Todo/German_NEW.ini](Todo/German_NEW.ini). Preserve existing entries and replace matching keys.
 
 Validate completed translation batches using `php Tools/check_translation_batch.php Todo/English_NEW.ini Todo/German_NEW.ini`. Do not merge standalone batches into the full translation unless requested.
