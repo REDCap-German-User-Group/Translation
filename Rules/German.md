@@ -1,12 +1,15 @@
 # Übersetzungsregeln / Guidelines
 
-Diese Regeln sind nicht notwendiger Weise auf die Deutsche Community limitiert.
-Es sollte wohl eine breitere Community Diskussion angestoßen werden, ob manche Begriffe Sprachen-übergreifend nicht oder auf eine bestimmte Art übersetzt werden, um möglichst große Harmonisierung zu erreichen.
-
-
 ## Allgemein
 
-- Allgemein immer versuchen, eine Übersetzung (ein Wort) zu finden, das das englische Original erahnen lässt.
+Verwende eine natürliche, präzise und gut verständliche deutsche Sprache. Bewahre die fachliche Bedeutung des englischen Originals und berücksichtige den jeweiligen Verwendungskontext in REDCap.
+
+Bevorzuge bei mehreren gleichwertigen Übersetzungsmöglichkeiten eine Formulierung, die das englische Original erkennen lässt. Dies erleichtert den Wechsel zwischen Sprachversionen sowie die Nutzung englischsprachiger Dokumentation, Schulungsmaterialien und Community-Beiträge.
+
+Übersetze sinngemäß. Vermeide unnötig wörtliche Übersetzungen, englische Satzstrukturen und unübliche deutsche Wortschöpfungen.
+
+Verwende für gleiche Konzepte möglichst einheitliche Begriffe. Berücksichtige dabei die festgelegte Terminologie und den bestehenden deutschen Sprachbestand. Übernimm offensichtlich fehlerhafte oder unpassende frühere Übersetzungen nicht ungeprüft.
+
 - Auf Imperative (in Menüpunkten, auf Buttons) verzichten (z.B. nicht "Verwalte Sperrung" sondern "Sperren verwalten").
 - Da das REDCap UI an vielen Stellen sehr längensensitiv ist, sollten insbesondere für Strings mit einzelne Worte oder sehr kurzen Sequenzen möglichst gleich lange (oder kürzere) Übersetzungen gefunden werden, um einen Overflow oder ungünstige Umbrüche über die Grenzen eines UI-Widgets zu vermeiden. 
 - Deutsche Umlaute und ß immer direkt verwenden, also ä/ö/ü/Ä/Ö/Ü/ß statt ae/oe/ue/Ae/Oe/Ue/ss. In vollständig großgeschriebenen Wörtern Umlaute ebenfalls verwenden (Ä/Ö/Ü), aber ß als SS schreiben.
@@ -85,9 +88,6 @@ _"Here, you can ..."_ soll immer förmlich ("Sie") übersetzt werden. Gegebenenf
 Vermeiden. Generisches Maskulin. Kürzer und einfacher zu lesen/verstehen.
 
 ## Dinge, die NICHT übersetzt werden sollten
-
-_Nicht notwendiger Weise limitiert auf Deutsch - Community Diskussion, ob manche Begriffe übergreifend nicht oder auf bestimmte Art übersetzt werden, um möglichst große Harmonisierung zu erreichen._
-
 
 - REDCap-spezifische Fachbegriffe (wie z.B. Action Tags, Smart Variables, Piping)
 - (Technische) Fehlermeldungen, insbesondere API, die nicht für Endbenutzer intendiert sind. Beibehaltung des Englischen erleichtert die internationale Kommunikation (Hilfestellung auf der Community Site; Bug Reports).
